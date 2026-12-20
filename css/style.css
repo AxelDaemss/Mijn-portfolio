@@ -156,13 +156,15 @@ svg.v rect.v-ink, svg.v circle.v-ink{fill:var(--color-highlight); stroke:var(--c
 svg.v .v-cursor{fill:var(--color-text); stroke:none}
 
 /* Over mij */
-.over{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--space-about-gap); align-items:center}
+.over{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--space-3xl) var(--space-about-gap); align-items:center}
 .over .groot{font:var(--weight-bold) var(--text-quote)/var(--leading-heading) var(--font-heading); letter-spacing:var(--tracking-snug); margin:0 0 var(--space-l)}
 .over p{font-size:var(--text-l); max-width:var(--measure-l); margin:0 0 var(--space-m)}
-.naast{margin-top:var(--space-xl); padding-top:var(--space-l); border-top:var(--border-thin) solid var(--color-border); max-width:var(--measure-l)}
-.naast h3{font:var(--weight-extrabold) var(--text-m)/var(--leading-heading) var(--font-heading); margin:0 0 var(--space-2xs)}
-.over .naast p{margin:0}
-.portret{display:block; justify-self:center; width:var(--size-portrait); max-width:100%; height:auto; margin:calc(var(--space-3xl) * -1) 0 0; border:var(--border) solid var(--color-border); border-radius:var(--radius-l); box-shadow:var(--shadow-l); background:var(--color-bg)}
+.naast{grid-column:2; grid-row:2}
+.naast h3{font:var(--weight-extrabold) var(--text-m)/var(--leading-heading) var(--font-heading); margin:0 0 var(--space-s)}
+.portret, .naast-foto{justify-self:center; width:var(--size-about-photo); max-width:100%}
+.portret{display:block; height:auto; border:var(--border) solid var(--color-border); border-radius:var(--radius-l); box-shadow:var(--shadow-l); background:var(--color-bg)}
+.naast-foto{grid-column:1; grid-row:2}
+.naast-foto .bijschrift{font-size:var(--text-xs); margin:var(--space-s) var(--space-3xs) 0}
 
 /* Contact */
 .contact{margin:var(--space-6xl) 0 0; background:var(--color-text); color:var(--color-on-dark); border-radius:var(--radius-xl); padding:var(--space-contact); position:relative; overflow:hidden}
@@ -201,8 +203,10 @@ footer{padding:var(--space-2xl) 0 var(--space-3xl); color:var(--color-text-muted
   .hero .wrap{grid-template-columns:minmax(0,1fr); gap:var(--space-4xl)}
   .project{grid-template-columns:minmax(0,1fr)}
   .project.omgekeerd .tekst{order:0}
-  .over{grid-template-columns:1fr}
-  .portret{justify-self:start; width:var(--size-portrait-mobile); margin-top:0}
+  .over{grid-template-columns:minmax(0,1fr)}
+  .over{gap:var(--space-xl)}
+  .naast, .naast-foto{grid-column:auto; grid-row:auto}
+  .portret, .naast-foto{justify-self:start; width:var(--size-about-photo-mobile)}
 }
 
 /* Gsm */

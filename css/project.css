@@ -100,6 +100,7 @@
 .figuur:is(.breed,.midden,.telefoon) figcaption{justify-content:center; text-align:center}
 .kaarten + .figuur.midden{margin-top:var(--space-4xl)}
 .figuur.midden + .figuur{margin-top:var(--space-4xl)}
+.figuur.staand{width:100%; max-width:var(--size-photo-standing); justify-self:center}
 .figuur .scherm.smal{max-width:var(--size-shot)}
 .figuur .team-foto{max-width:var(--size-shot)}
 .figuur figcaption.midden{justify-content:center}

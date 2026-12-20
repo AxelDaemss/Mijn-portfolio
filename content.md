@@ -84,7 +84,7 @@ Bewust niet op de site: namen van klanten of contactpersonen die niet openbaar z
 ## 4. Over mij
 
 Doel: weten wie ik ben
-Inhoud: wat ik studeer, welke rol ik meestal neem in een team, wat ik naast school doe, een portretfoto
+Inhoud: wat ik studeer, welke rol ik meestal neem in een team, wat ik naast school doe (met een foto), een portretfoto
 
 ## 5. Contact
 
@@ -95,6 +95,6 @@ Inhoud: per kanaal het volledige adres, met een knop om meteen te mailen. E-mail
 
 - MindRush: achternamen van de teamleden (nodig?)
 - MPI: wie er in het team zat
-- Over mij: in welk jaar ik zit, meer over tennis
+- Over mij: in welk jaar ik zit, bij welke club ik tennis
 - Kubernetes: screenshots zodra de stack draait
 - Digital Workshop: nieuwe screenshots naarmate de app groeit
