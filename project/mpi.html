@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="nl" class="geen-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPI Messaging App · Axel Daems</title>
+<meta name="description" content="MPI Messaging App, een webapp voor de werkzoekers van MPI Oosterlo: berichten en vacatures die bij je passen. Groepsproject van Axel Daems.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:title" content="MPI Messaging App · Axel Daems">
+<meta property="og:description" content="MPI Messaging App, een webapp voor de werkzoekers van MPI Oosterlo: berichten en vacatures die bij je passen. Groepsproject van Axel Daems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/project.css">
+</head>
+<body class="detail mint">
+<header class="kop">
+  <div class="wrap">
+    <a class="naam" href="../index.html">Axel Daems</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="../index.html#werk">Werk</a>
+      <a href="../index.html#over">Over mij</a>
+      <a class="knop zon" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="d-hero" aria-labelledby="titel">
+    <div class="wrap">
+      <div class="d-intro">
+        <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
+        <span class="context in in-0">Groepsproject, opgeleverd aan MPI Oosterlo</span>
+        <h1 id="titel" class="in in-1">MPI Messaging App</h1>
+        <p class="d-lead in in-2">Een webapp voor de werkzoekers van MPI Oosterlo: berichten sturen naar je jobcoach, je werk of je familie, en vacatures vinden die bij je passen. Ik bouwde het deel dat bepaalt welke vacatures je te zien krijgt.</p>
+        <div class="acties in in-3"><a class="knop zon" href="https://mpi.digitalinnovation.be/" target="_blank" rel="noopener">Bekijk de app</a></div>
+        <ul class="tech in in-2" aria-label="Gebruikt"><li>Laravel</li><li>Livewire</li><li>Alpine.js</li><li>Tailwind CSS</li></ul>
+      </div>
+      <figure class="d-beeld in in-3">
+        <div class="foto"><img src="../img/mpi-oplevering.jpg" alt="Het team stelt de app voor aan MPI Oosterlo. Rechts op een laptop het scherm Waarover wil je praten?" width="1080" height="804"></div>
+        <figcaption><span class="label">Foto</span>De oplevering bij MPI Oosterlo, semester 1, lesweek 9.</figcaption>
+      </figure>
+      <dl class="feiten in in-3">
+        <div><dt>Wat</dt><dd>Webapp voor werkzoekers</dd></div>
+        <div><dt>Klant</dt><dd>MPI Oosterlo</dd></div>
+        <div><dt>Opgeleverd</dt><dd>Semester 1, lesweek 9</dd></div>
+        <div><dt>Mijn rol</dt><dd>Welke vacatures je ziet</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="d-sectie" aria-labelledby="vraag-titel">
+      <div class="d-split">
+        <div class="d-tekst">
+          <div class="d-kop"><h2 id="vraag-titel">Voor wie</h2></div>
+          <p>MPI Oosterlo begeleidt mensen met een beperking, ook op weg naar werk. Wie werk zoekt, doet dat samen met een jobcoach.</p>
+          <p>De app helpt op twee manieren: berichten sturen naar je jobcoach, je werk of je familie, en vacatures vinden die bij je passen.</p>
+        </div>
+        <div class="d-tekst">
+          <p class="statement">Grote knoppen, weinig tekst, en een knop om voor te lezen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sectie d-beeldsectie">
+      <figure class="figuur breed">
+        <div class="scherm"><img class="vol" src="../img/mpi-home.jpg" alt="Het startscherm van de MPI-app: What do you want to do? Twee grote knoppen, Messages om berichten te sturen naar je coach, je werk of je familie, en Find work voor vacatures, sollicitaties en begeleiding. Rechtsboven een code om naar je familie te sturen." width="1600" height="603" loading="lazy"></div>
+        <figcaption><span class="label">Screenshot</span>Het startscherm: twee grote keuzes, berichten of werk zoeken. Rechts de code die je naar je familie stuurt.</figcaption>
+      </figure>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="app-titel">
+      <div class="d-kop"><h2 id="app-titel">Wat de app doet</h2><p>De app bestaat uit drie delen, en werkt in het Nederlands en het Engels.</p></div>
+      <ul class="kaarten">
+        <li class="kaart"><h3>Berichten</h3><p>Een werkzoeker praat met zijn jobcoach, met iemand van het bedrijf waar hij werkt, en met familie en vrienden. Met een code geeft hij zijn familie toegang.</p></li>
+        <li class="kaart"><h3>Werk zoeken</h3><p>Vacatures komen één voor één in beeld, met een foto en een knop om de tekst voor te lezen. Duim omhoog of omlaag.</p></li>
+        <li class="kaart"><h3>Mijn jobs</h3><p>Per sollicitatie zie je waar ze zit: bij de coach, bij de werkgever, of is er een antwoord. Telkens met één zin die zegt wat je zelf moet doen.</p></li>
+      </ul>
+    </section>
+
+    <section class="d-sectie d-beeldsectie">
+      <div class="galerij">
+      <figure class="figuur">
+        <div class="scherm"><img class="vol" src="../img/mpi-jobs.jpg" alt="Het scherm My jobs: vier sollicitaties als kaarten, zoals Kantoorhulp bij Depot Janssens en Bakkerijhulp bij Oosterloo Bakery. Elke kaart toont drie stappen, Coach, Employer en Answer, met een vinkje, een klok of een telefoon. Daaronder een zin zoals Your coach is looking at this job. You don't have to do anything, en een knop om voor te lezen." width="1600" height="956" loading="lazy"></div>
+        <figcaption><span class="label">Screenshot</span>My jobs: per sollicitatie drie stappen, en één zin die zegt wat je moet doen.</figcaption>
+      </figure>
+      <figure class="figuur">
+        <div class="scherm"><img class="vol" src="../img/mpi-gesprekken.jpg" alt="Het scherm My conversations met vier gesprekken: Fiona Family van familie en vrienden, Jack Coach de jobcoach, Ada Admin en Wendy Worker van het bedrijf. Rechtsboven een knop om meldingen aan te zetten." width="1600" height="502" loading="lazy"></div>
+        <figcaption><span class="label">Screenshot</span>De gesprekken: familie, jobcoach, beheerder en een collega op het werk. Met testgegevens.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="deed-titel">
+      <div class="d-kop"><h2 id="deed-titel">Wat ik deed: welke vacatures je ziet</h2><p>Ik bouwde het deel dat bepaalt welke vacatures een werkzoeker ziet, op basis van afstand en profiel.</p></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Afstand</h3><p>Een vacature verschijnt alleen als ze niet te ver ligt van de werkzoeker.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Eigenschappen</h3><p>Een vacature verschijnt alleen als ze past bij het profiel van de werkzoeker, zoals zijn skills en werkvoorkeuren.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Find work</h3><p>De vacatures die overblijven, krijgt de werkzoeker te zien in Find work.</p></li>
+      </ol>
+    </section>
+
+    <section class="d-sectie d-beeldsectie">
+      <figure class="figuur midden">
+          <div class="scherm"><img class="vol" src="../img/mpi-vacatures.jpg" alt="Het scherm Find work in de MPI-app. In het midden een vacature als kaart: Hulp facturen scannen bij Oosterloo Bakery, Markt 12, 2440 Geel, met een foto van brood en een knop om de tekst voor te lezen. Links en rechts pijlen om te bladeren, onderaan een oranje knop met duim omlaag en een groene met duim omhoog. Bovenaan My jobs en de taalkeuze EN en NL." width="1400" height="1073" loading="lazy"></div>
+          <figcaption><span class="label">Screenshot</span>Find work: hier komen de vacatures die door mijn filter komen, één per keer.</figcaption>
+        </figure>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="stack-titel">
+      <div class="d-kop"><h2 id="stack-titel">Gebouwd met de TALL-stack</h2><p>Vier tools, en elk staat voor een letter.</p></div>
+      <ul class="letters">
+        <li><b aria-hidden="true">T</b><span>Tailwind CSS</span></li>
+        <li><b aria-hidden="true">A</b><span>Alpine.js</span></li>
+        <li><b aria-hidden="true">L</b><span>Laravel</span></li>
+        <li><b aria-hidden="true">L</b><span>Livewire</span></li>
+      </ul>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="resultaat-titel">
+      <div class="d-split">
+        <div class="d-tekst">
+          <div class="d-kop"><h2 id="resultaat-titel">Het resultaat</h2></div>
+          <p>We leverden de app op aan MPI Oosterlo, in semester 1, lesweek 9. Ze staat online op mpi.digitalinnovation.be.</p>
+        </div>
+        <div class="d-tekst">
+          <p class="statement">Opgeleverd aan een echte klant.</p>
+        </div>
+      </div>
+    </section>
+
+    <a class="volgende zon" href="urenapp.html">
+      <span class="context">Volgend project</span>
+      <strong>Urenapp voor Lynx Automation</strong>
+      <span class="zin">Een Android-app waarmee werknemers hun uren registreren en de werkgever ze opvolgt.</span>
+      <span class="knop wit" aria-hidden="true">Bekijk de urenapp</span>
+    </a>
+  </div>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-titel">
+    <div class="contact">
+      <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
+      <h2 id="contact-titel">Contacteer mij.</h2>
+      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <ul class="kanalen">
+        <li>
+          <span class="kanaal">E-mail</span>
+          <a class="adres" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">axel.daems@outlook.com</a>
+          <span class="kanaal-acties"><a class="knop zon" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">Mail me</a></span>
+        </li>
+        <li>
+          <span class="kanaal">LinkedIn</span>
+          <a class="adres" href="https://www.linkedin.com/in/axel-daems-630370376/" target="_blank" rel="noopener">linkedin.com/in/axel-daems-630370376</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Axel Daems, 2026</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

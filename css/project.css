@@ -1,0 +1,157 @@
+/* Projectpagina · richting 1: Kleurrijk en speels
+   Eén pagina per project, in de kleur van dat project (--project en --op-project uit style.css).
+   Alleen tokens uit tokens.css. Breekpunten: 60em = tablet, 40em = gsm. */
+
+/* Hero in de kleur van het project: alleen tekst, met de feiten eronder */
+.d-hero{position:relative; isolation:isolate; overflow:hidden; background:var(--project); color:var(--op-project); border-bottom:var(--border) solid var(--color-border); padding:var(--space-4xl) 0 var(--space-3xl)}
+.d-hero::before{content:""; position:absolute; inset:0; z-index:-1; background-image:radial-gradient(circle, var(--patroon) var(--size-pattern-dot), transparent var(--size-pattern-dot)); background-size:var(--size-pattern) var(--size-pattern)}
+.d-hero :focus-visible{outline-color:var(--op-project)}
+.d-hero .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0 var(--space-3xl); align-items:center}
+.d-intro{max-width:var(--measure-l)}
+.d-beeld{margin:0}
+.d-beeld figcaption{display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-xs) var(--space-s); margin:var(--space-m) var(--space-3xs) 0; font-size:var(--text-s)}
+.d-beeld .telefoons img{width:40%}
+.d-hero .feiten{grid-column:1 / -1}
+
+.kruimel{margin:0 0 var(--space-2xl)}
+.kruimel a{display:inline-flex; align-items:center; min-height:var(--size-target); padding:0 var(--space-m); border:var(--border-thin) solid currentColor; border-radius:var(--radius-pill); font:var(--weight-semibold) var(--text-s)/var(--leading-none) var(--font-heading); text-decoration:none}
+.kruimel a:hover{background:var(--op-project); color:var(--project)}
+.d-hero h1{font:var(--weight-black) var(--text-project-title)/var(--leading-display) var(--font-heading); letter-spacing:var(--tracking-title); margin:0 0 var(--space-l)}
+.d-lead{font-size:var(--text-xl); line-height:var(--leading-relaxed); max-width:var(--measure-m); margin:0 0 var(--space-l)}
+.d-hero .acties{margin-top:var(--space-xl)}
+
+/* Feiten: een rij onderaan de hero, gescheiden door een lijn */
+.feiten{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, var(--size-fact)), 1fr)); gap:var(--space-l) var(--space-xl); margin:var(--space-4xl) 0 0; padding:var(--space-l) 0 0; border-top:var(--border-thin) solid currentColor}
+.feiten dt{margin:0 0 var(--space-2xs); font:var(--weight-semibold) var(--text-s)/var(--leading-heading) var(--font-heading)}
+.feiten dd{margin:0; font:var(--weight-bold) var(--text-l)/var(--leading-snug) var(--font-heading)}
+
+/* Secties */
+.d-sectie{padding-top:var(--space-6xl)}
+.d-beeldsectie{padding-top:var(--space-5xl)}
+.d-kop{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:var(--space-m) var(--space-2xl); margin-bottom:var(--space-2xl)}
+.d-kop h2{font:var(--weight-black) var(--text-detail-title)/var(--leading-tight) var(--font-heading); letter-spacing:var(--tracking-title); margin:0}
+.d-kop p{margin:0; max-width:var(--measure-m); font-size:var(--text-l); color:var(--color-text-muted)}
+.d-tekst p{margin:0 0 var(--space-m); max-width:var(--measure-l); font-size:var(--text-l)}
+.d-tekst .rol{margin-top:var(--space-l)}
+.d-split{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--space-3xl); align-items:center}
+.d-split.boven{align-items:start}
+.d-split.boven h3{margin:0 0 var(--space-s); font:var(--weight-extrabold) var(--text-l)/var(--leading-heading) var(--font-heading)}
+.d-split.omgekeerd > :first-child{order:2}
+.d-noot{margin:var(--space-2xl) 0 0; display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-s) var(--space-m); font-size:var(--text-l); max-width:none}
+
+/* Kaarten: regels, stappen, wat ik deed */
+.kaarten{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, var(--size-card)), 1fr)); gap:var(--space-l)}
+.kaarten.lijst{grid-template-columns:minmax(0,1fr)}
+.kaarten.vijf{grid-template-columns:repeat(5, minmax(0,1fr)); gap:var(--space-m)}
+.kaart{position:relative; background:var(--color-bg); border:var(--border) solid var(--color-border); border-radius:var(--radius-l); padding:var(--space-l); box-shadow:var(--shadow-m); transition:transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out)}
+.kaart:hover{transform:translate(var(--lift), var(--lift)); box-shadow:var(--shadow-hover)}
+.kaart h3{font:var(--weight-extrabold) var(--text-card-title)/var(--leading-heading) var(--font-heading); margin:var(--space-m) 0 var(--space-xs)}
+.kaart p{margin:0}
+.kaart.mijn{background:var(--color-tint-highlight)}
+.mijn-kant{margin:0 0 var(--space-s); font:var(--weight-bold) var(--text-s)/var(--leading-heading) var(--font-heading); color:var(--color-text-muted)}
+.lijst .kaart{display:grid; grid-template-columns:auto minmax(0,1fr); gap:var(--space-3xs) var(--space-ml); align-items:start}
+.lijst .kaart .nr{grid-row:span 2}
+.lijst .kaart h3{margin:var(--space-2xs) 0 0}
+.nr{display:grid; place-items:center; width:var(--size-number); aspect-ratio:1; border-radius:var(--radius-m); border:var(--border) solid var(--color-border); background:var(--project); color:var(--op-project); font:var(--weight-black) var(--text-xl)/var(--leading-none) var(--font-heading)}
+/* Kaart zonder nummer: de titel staat bovenaan */
+.lijst .kaart:not(:has(.nr)){display:block}
+.kaart > h3:first-child{margin-top:0}
+
+/* Eén grote zin: wat ik deed */
+.statement{position:relative; margin:0; padding:var(--space-2xl) var(--space-2xl) var(--space-2xl) calc(var(--space-2xl) + var(--space-xl)); background:var(--color-bg); border:var(--border) solid var(--color-border); border-radius:var(--radius-xl); box-shadow:var(--shadow-xl); font:var(--weight-bold) var(--text-quote)/var(--leading-heading) var(--font-heading); letter-spacing:var(--tracking-snug)}
+.team-lijst + .statement,.kaarten + .statement{margin-top:var(--space-2xl)}
+.kaarten + .figuur{margin-top:var(--space-3xl)}
+.statement::before{content:""; position:absolute; left:var(--space-xl); top:var(--space-2xl); bottom:var(--space-2xl); width:var(--space-xs); border-radius:var(--radius-pill); background:var(--project); border:var(--border-thin) solid var(--color-border)}
+
+/* TALL-stack: één tegel per letter */
+.letters{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:var(--space-m)}
+.letters li{display:flex; flex-direction:column; justify-content:space-between; gap:var(--space-l); padding:var(--space-l); border:var(--border) solid var(--color-border); border-radius:var(--radius-l); box-shadow:var(--shadow-hover)}
+.letters li:nth-child(1){background:var(--color-fresh)}
+.letters li:nth-child(2){background:var(--color-highlight)}
+.letters li:nth-child(3){background:var(--color-pop)}
+.letters li:nth-child(4){background:var(--color-accent); color:var(--color-on-dark)}
+.letters b{font:var(--weight-black) var(--text-letter)/var(--leading-display) var(--font-heading)}
+.letters span{font:var(--weight-bold) var(--text-m)/var(--leading-heading) var(--font-heading)}
+
+/* Team */
+.team-lijst{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, var(--size-card)), 1fr)); gap:var(--space-m)}
+.team-lijst li{display:flex; align-items:center; gap:var(--space-m); padding:var(--space-m); background:var(--color-bg); border:var(--border) solid var(--color-border); border-radius:var(--radius-m); box-shadow:var(--shadow-m)}
+.team-lijst li.ik{background:var(--color-tint-highlight)}
+.team-lijst b{display:block; font:var(--weight-bold) var(--text-m)/var(--leading-heading) var(--font-heading)}
+.team-lijst span{font-size:var(--text-s); color:var(--color-text-muted)}
+.avatar{flex:none; display:grid; place-items:center; width:var(--size-number); aspect-ratio:1; border-radius:var(--radius-round); border:var(--border) solid var(--color-border); font:var(--weight-black) var(--text-base)/var(--leading-none) var(--font-heading); background:var(--color-bg-soft)}
+.team-lijst li.ik .avatar{background:var(--color-highlight)}
+
+/* Grote labels, zoals de onderdelen van het deurslot */
+.tech.groot{gap:var(--space-s)}
+.tech.groot li{font-size:var(--text-m); padding:var(--space-2xs) var(--space-m); box-shadow:var(--shadow-press)}
+
+/* Beelden met een bijschrift */
+.figuur{margin:0}
+.figuur figcaption{display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-xs) var(--space-s); margin:var(--space-l) var(--space-3xs) 0; font-size:var(--text-s); color:var(--color-text-muted)}
+.label{display:inline-block; padding:var(--space-2xs) var(--space-s); border:var(--border-thin) solid var(--color-border); border-radius:var(--radius-pill); background:var(--color-bg); color:var(--color-text); font:var(--weight-bold) var(--text-xs)/var(--leading-none) var(--font-heading)}
+.figuur.schema .scherm{transform:none}
+.scherm.video{aspect-ratio:16 / 9}
+.scherm.video iframe{display:block; width:100%; height:100%; border:0}
+.figuur .scherm.midden{max-width:var(--size-schema); margin:0 auto}
+/* Grote beelden tussen de secties */
+.figuur:is(.breed,.midden){max-width:var(--size-schema); margin-inline:auto}
+.figuur.telefoon .telefoons{max-width:var(--size-schema); margin-inline:auto}
+.figuur:is(.breed,.midden,.telefoon) figcaption{justify-content:center; text-align:center}
+.kaarten + .figuur.midden{margin-top:var(--space-4xl)}
+.figuur.midden + .figuur{margin-top:var(--space-4xl)}
+.figuur .scherm.smal{max-width:var(--size-shot)}
+.figuur .team-foto{max-width:var(--size-shot)}
+.figuur figcaption.midden{justify-content:center}
+.figuur.schema figcaption{justify-content:center}
+
+/* Galerij: beelden twee aan twee, zoals de stappen van een bestelling */
+.galerij{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:var(--space-3xl) var(--space-2xl); align-items:start; margin-top:var(--space-4xl)}
+
+/* Volgend project: een rustige rij tussen twee lijnen, met een blokje in de kleur van dat project */
+.volgende{display:grid; grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"kleur context knop" "kleur titel knop" "kleur zin knop"; align-items:center; gap:var(--space-3xs) var(--space-l); margin-top:var(--space-6xl); padding:var(--space-xl) 0; border-block:var(--border-thin) solid var(--color-border); color:var(--color-text); text-decoration:none}
+.volgende::before{content:""; grid-area:kleur; align-self:stretch; width:var(--space-xs); border-radius:var(--radius-pill); background:var(--project); border:var(--border-thin) solid var(--color-border)}
+.volgende .context{grid-area:context; justify-self:start; margin:0; padding:0; background:none; color:var(--color-text-muted)}
+.volgende strong{grid-area:titel; display:block; margin:var(--space-2xs) 0 0; font:var(--weight-black) var(--text-card-title)/var(--leading-heading) var(--font-heading)}
+.volgende .zin{grid-area:zin; display:block; color:var(--color-text-muted); max-width:var(--measure-m)}
+.volgende .knop{grid-area:knop; pointer-events:none}
+.volgende:hover strong{text-decoration:underline; text-underline-offset:var(--space-2xs)}
+.volgende:hover .knop{transform:translate(var(--lift), var(--lift)); box-shadow:var(--shadow-hover)}
+
+/* Contact op een projectpagina: kleiner dan op de startpagina, zonder vormen */
+.detail .contact{margin-top:var(--space-5xl); padding:var(--space-2xl) var(--space-contact)}
+.detail .contact .bol{display:none}
+.detail .contact h2{font-size:var(--text-detail-title); max-width:none; margin-bottom:var(--space-s)}
+.detail .contact p{font-size:var(--text-l); margin-bottom:var(--space-l)}
+
+@media (prefers-reduced-motion: reduce){
+  .kaart{transition:none}
+}
+
+/* Tablet */
+@media (max-width: 60em){
+  .d-split,.d-hero .wrap,.galerij{grid-template-columns:minmax(0,1fr)}
+  .d-beeld{margin-top:var(--space-2xl)}
+  .d-split.omgekeerd > :first-child{order:0}
+  .kaarten.vijf{grid-template-columns:repeat(auto-fit, minmax(min(100%, var(--size-fact)), 1fr))}
+}
+
+/* Gsm */
+@media (max-width: 40em){
+  .d-hero{padding:var(--space-l) 0 var(--space-2xl)}
+  .kruimel{margin-bottom:var(--space-l)}
+  .feiten{margin-top:var(--space-2xl); grid-template-columns:repeat(2, minmax(0,1fr)); gap:var(--space-m)}
+  .feiten dd{font-size:var(--text-m)}
+  .feiten div:last-child:nth-child(odd){grid-column:1 / -1}
+  .d-sectie{padding-top:var(--space-5xl)}
+  .d-beeldsectie{padding-top:var(--space-4xl)}
+  .lijst .kaart{display:block}
+  .lijst .kaart h3{margin:var(--space-m) 0 var(--space-xs)}
+  .letters{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .statement{padding:var(--space-l) var(--space-l) var(--space-l) calc(var(--space-l) + var(--space-l))}
+  .statement::before{left:var(--space-m); top:var(--space-l); bottom:var(--space-l)}
+  .statement{border-radius:var(--radius-xl-mobile)}
+  .volgende{grid-template-columns:auto minmax(0,1fr); grid-template-areas:"kleur context" "kleur titel" "kleur zin" "kleur knop"; margin-top:var(--space-5xl)}
+  .volgende .knop{justify-self:start; margin-top:var(--space-m)}
+  .detail .contact{padding:var(--space-xl) var(--space-l)}
+}

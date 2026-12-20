@@ -1,0 +1,194 @@
+/* Design tokens · richting 1: Kleurrijk en speels
+   Elke kleur, letter, maat en afstand van de site staat in dit bestand.
+   style.css en main.js gebruiken alleen deze namen, nooit een losse waarde. */
+
+:root{
+  /* Kleur: basis */
+  --color-text:#1A1033;
+  --color-text-muted:#5B5470;
+  --color-bg:#FFFFFF;
+  --color-bg-soft:#EFEBFF;
+  --color-bg-header:rgba(255,255,255,.92);
+  --color-border:var(--color-text);
+  --color-shadow:var(--color-text);
+  --color-shadow-soft:rgba(26,16,51,.9);
+  --color-focus:var(--color-text);
+
+  /* Kleur: accenten */
+  --color-accent:#6C4CF1;
+  --color-accent-strong:#4B2FC9;
+  --color-accent-soft:#B7A6FF;
+  --color-accent-overlay:rgba(75,47,201,.9);
+  --color-highlight:#FFC83D;
+  --color-fresh:#2ED3A8;
+  --color-pop:#FF5DA2;
+
+  /* Kleur: zachte vlakken */
+  --color-tint-fresh:#E6FBF5;
+  --color-tint-highlight:#FFF6DA;
+  --color-tint-pop-strong:#FFE3EF;
+  --color-sketch-line:#CFC6F5;
+
+  /* Kleur: op een donker of gekleurd vlak */
+  --color-on-dark:#FFFFFF;
+  --color-on-dark-muted:#D9D3EA;
+  --color-on-accent-muted:#E7E1FF;
+  --color-on-dark-line:rgba(255,255,255,.4);
+  --color-label-bg:rgba(255,255,255,.9);
+  --color-pattern:rgba(26,16,51,.1);
+  --color-pattern-on-dark:rgba(255,255,255,.1);
+  --color-shape-soft:rgba(255,255,255,.22);
+
+  /* Kleur: status */
+  --color-disabled-bg:#E4E1EC;
+  --color-disabled-text:#6E6880;
+  --color-correct:var(--color-fresh);
+  --color-wrong:var(--color-pop);
+
+  /* Kleur: het spel in de hero (canvas) */
+  --color-game-bg:var(--color-accent-strong);
+  --color-game-dots:rgba(255,255,255,.05);
+  --color-game-track:rgba(255,255,255,.2);
+
+  /* Kleur per project */
+  --color-project-mindrush:var(--color-accent);
+  --color-project-mpi:var(--color-fresh);
+  --color-project-lynx:var(--color-highlight);
+  --color-project-deurslot:var(--color-text);
+  --color-project-inkt:var(--color-pop);
+  --color-project-workshop:#2B59C3;
+  --color-project-cloud:#1E7A46;
+
+  /* Letters */
+  --font-heading:"Outfit", system-ui, sans-serif;
+  --font-body:"Work Sans", system-ui, sans-serif;
+  --weight-regular:400;
+  --weight-medium:500;
+  --weight-semibold:600;
+  --weight-bold:700;
+  --weight-extrabold:800;
+  --weight-black:900;
+
+  --text-xs:.875rem;
+  --text-s:.9375rem;
+  --text-base:1rem;
+  --text-m:1.0625rem;
+  --text-l:1.125rem;
+  --text-xl:1.25rem;
+  --text-strip:clamp(1.125rem, 2vw, 1.5rem);
+  --text-subtitle:clamp(1.25rem, 2vw, 1.5rem);
+  --text-quote:clamp(1.625rem, 2.8vw, 2.25rem);
+  --text-game-title:clamp(1.75rem, 3vw, 2.5rem);
+  --text-project-title:clamp(2.5rem, 5vw, 4.25rem);
+  --text-section-title:clamp(2.75rem, 6vw, 5rem);
+  --text-hero:clamp(3.25rem, 7vw, 6.25rem);
+  --text-contact:clamp(2.375rem, 5vw, 4rem);
+  --text-detail-title:clamp(2.25rem, 4.5vw, 3.5rem);
+  --text-card-title:clamp(1.25rem, 2vw, 1.5rem);
+  --text-letter:clamp(3rem, 6vw, 4.5rem);
+  --text-next:clamp(2.25rem, 6vw, 4.75rem);
+  --text-sketch-title:17px;
+  --text-sketch-letter:22px;
+  --text-sketch-small:13px;
+
+  --leading-display:.92;
+  --leading-tight:1.1;
+  --leading-heading:1.2;
+  --leading-snug:1.3;
+  --leading-relaxed:1.6;
+  --leading-body:1.65;
+  --leading-none:1;
+
+  --tracking-display:-.04em;
+  --tracking-title:-.03em;
+  --tracking-snug:-.015em;
+
+  --measure-s:32ch;
+  --measure-m:40ch;
+  --measure-l:52ch;
+
+  /* Afstanden */
+  --space-4xs:2px;
+  --space-3xs:4px;
+  --space-2xs:6px;
+  --space-xs:8px;
+  --space-s:12px;
+  --space-m:16px;
+  --space-ml:20px;
+  --space-l:24px;
+  --space-xl:32px;
+  --space-2xl:40px;
+  --space-3xl:48px;
+  --space-4xl:64px;
+  --space-5xl:96px;
+  --space-6xl:120px;
+  --space-page:28px;
+  --space-page-mobile:18px;
+  --space-project:clamp(28px, 4vw, 56px);
+  --space-project-gap:clamp(28px, 4vw, 64px);
+  --space-about-gap:clamp(32px, 5vw, 80px);
+  --space-contact:clamp(36px, 6vw, 88px);
+
+  /* Vorm */
+  --border-thin:2px;
+  --border:3px;
+  --radius-tick:5px;
+  --radius-s:8px;
+  --radius-m:16px;
+  --radius-game:22px;
+  --radius-l:24px;
+  --radius-xl-mobile:28px;
+  --radius-phone:30px;
+  --radius-xl:36px;
+  --radius-pill:999px;
+  --radius-round:50%;
+
+  --shadow-press:1px 1px 0 var(--color-shadow);
+  --shadow-s:3px 3px 0 var(--color-shadow);
+  --shadow-m:4px 4px 0 var(--color-shadow);
+  --shadow-hover:6px 6px 0 var(--color-shadow);
+  --shadow-l:8px 8px 0 var(--color-shadow-soft);
+  --shadow-xl:10px 10px 0 var(--color-shadow);
+  --shadow-contact:5px 5px 0 var(--color-pop);
+  --lift:-2px;
+  --press:2px;
+  --header-blur:8px;
+
+  /* Maten */
+  --size-container:1280px;
+  --size-header:80px;
+  --size-scroll-offset:96px;
+  --size-target:44px;
+  --size-image-fallback:160px;
+  --size-control:48px;
+  --size-button:52px;
+  --size-dot:14px;
+  --size-dot-m:16px;
+  --size-phone:250px;
+  --size-shot:580px;
+  --size-squiggle:180px;
+  --size-shape-circle:120px;
+  --size-shape-circle-mobile:80px;
+  --size-blob-l:280px;
+  --size-blob-l-mobile:160px;
+  --size-blob-m:120px;
+  --size-blob-s:70px;
+  --size-fact:200px;
+  --size-portrait:300px;
+  --size-portrait-mobile:240px;
+  --size-schema:820px;
+  --size-card:250px;
+  --size-number:48px;
+  --size-pattern:28px;
+  --size-pattern-dot:2px;
+  --size-hero-shape:360px;
+
+  /* Beweging */
+  --duration-fast:.15s;
+  --duration-base:.25s;
+  --duration-slow:.7s;
+  --ease-out:cubic-bezier(.2, .8, .2, 1);
+  --stagger:90ms;
+  --tilt:1.2deg;
+}
+

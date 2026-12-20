@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="nl" class="geen-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slim deurslot · Axel Daems</title>
+<meta name="description" content="Een slim deurslot met sensoren, een ingesproken codewoord en een alarm. IoT-groepsproject van Axel Daems.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:title" content="Slim deurslot · Axel Daems">
+<meta property="og:description" content="Een slim deurslot met sensoren, een ingesproken codewoord en een alarm. IoT-groepsproject van Axel Daems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/project.css">
+</head>
+<body class="detail inkt">
+<header class="kop">
+  <div class="wrap">
+    <a class="naam" href="../index.html">Axel Daems</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="../index.html#werk">Werk</a>
+      <a href="../index.html#over">Over mij</a>
+      <a class="knop zon" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="d-hero" aria-labelledby="titel">
+    <div class="wrap">
+      <div class="d-intro">
+        <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
+        <span class="context in in-0">Groepsproject, IoT Essentials</span>
+        <h1 id="titel" class="in in-1">Slim deurslot</h1>
+        <p class="d-lead in in-2">Een deur die merkt dat je eraan komt en vraagt om een codewoord dat je inspreekt.</p>
+        <ul class="tech in in-2" aria-label="Gebruikt"><li>Python</li><li>Raspberry Pi 5</li><li>Pi Pico</li><li>MQTT</li><li>InfluxDB</li><li>Google Speech API</li></ul>
+        <div class="acties in in-3"><a class="knop zon" href="https://youtu.be/W36IxBnhLQk" target="_blank" rel="noopener">Bekijk de demo</a></div>
+      </div>
+      <figure class="d-beeld in in-3">
+        <div class="foto"><img src="../img/deurslot.jpg" alt="Het prototype van het slimme deurslot in een kartonnen doos: een deur met erboven een OLED-scherm en eronder een ultrasone sensor" width="780" height="585"></div>
+        <figcaption><span class="label">Foto</span>Het prototype, met het OLED-scherm boven de deur en de ultrasone sensor eronder.</figcaption>
+      </figure>
+      <dl class="feiten in in-3">
+        <div><dt>Vak</dt><dd>IoT Essentials (1ITF04-1)</dd></div>
+        <div><dt>Wanneer</dt><dd>Eerste jaar</dd></div>
+        <div><dt>Mijn rol</dt><dd>De software, in Python</dd></div>
+        <div><dt>Data</dt><dd>Via HTTPS naar InfluxDB</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="d-sectie" aria-labelledby="vraag-titel">
+      <div class="d-split">
+        <div class="d-tekst">
+          <div class="d-kop"><h2 id="vraag-titel">Het project</h2></div>
+          <p>Voor IoT Essentials bouwden we met vier een slim deurslot. Ieder had een eigen deel. Het mijne was de software.</p>
+          <p>De deur merkt dat er iemand nadert. Is het licht, dan vraagt ze om een codewoord. Is het donker, dan gaat het alarm altijd af.</p>
+        </div>
+        <div class="d-tekst">
+          <p class="statement">Een deur die merkt dat je eraan komt, en vraagt om een codewoord.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="deur-titel">
+      <div class="d-kop"><h2 id="deur-titel">Wat er gebeurt aan de deur</h2></div>
+      <ol class="kaarten">
+          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Iemand nadert</h3><p>Een ultrasone sensor merkt wanneer iemand de deur nadert. Met een potentiometer stel je de afstand in.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Licht: zeg het codewoord</h3><p>Een scherm en een speaker vragen om het codewoord. Juist: een servomotor opent de deur. Fout: een lamp knippert en een alarm gaat af.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Donker: alarm</h3><p>Is het donker, dan gaat het alarm altijd af. Een resetknop zet het weer uit.</p></li>
+      </ol>
+      <figure class="figuur schema">
+        <div class="scherm midden"><div class="inhoud"><svg class="v" viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schema van het slimme deurslot. Iemand nadert. Is het donker, dan gaat het alarm af. Is het licht, dan vragen het scherm en de speaker om een codewoord. Juist codewoord: de servo opent de deur. Fout: het alarm gaat af. Een resetknop op de Pico zet het alarm uit via MQTT.">
+  <defs><marker id="pijl-iot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="v-ink" d="M0 0 L10 5 L0 10z"/></marker></defs>
+  <rect class="v-bg" x="0" y="0" width="600" height="420" rx="8"/>
+  <g class="v-arrows" marker-end="url(#pijl-iot)">
+    <path d="M194 56 H242"/>
+    <path d="M356 56 H404"/>
+    <path d="M300 90 V130"/>
+    <path d="M300 196 V222 H110 V254"/>
+    <path d="M300 222 H490 V254"/>
+    <path d="M490 320 V346"/>
+  </g>
+  <path class="v-dash" d="M24 380 H12 V56 H22"/>
+  <rect class="v-node" x="24" y="24" width="170" height="64" rx="8"/>
+  <text class="v-t" x="109" y="52" text-anchor="middle">Iemand nadert</text><text class="v-s" x="109" y="72" text-anchor="middle">ultrasone sensor</text>
+  <polygon class="v-node" points="300,22 356,56 300,90 244,56"/>
+  <text class="v-t" x="300" y="62" text-anchor="middle">Donker?</text>
+  <text class="v-s" x="380" y="48" text-anchor="middle">ja</text>
+  <text class="v-s" x="318" y="116">nee</text>
+  <rect class="v-node v-alert" x="406" y="24" width="170" height="64" rx="8"/>
+  <text class="v-t" x="491" y="52" text-anchor="middle">Alarm</text><text class="v-s" x="491" y="72" text-anchor="middle">gaat altijd af</text>
+  <rect class="v-node" x="180" y="132" width="240" height="64" rx="8"/>
+  <text class="v-t" x="300" y="160" text-anchor="middle">Codewoord inspreken</text><text class="v-s" x="300" y="180" text-anchor="middle">scherm en speaker vragen erom</text>
+  <text class="v-s" x="300" y="244" text-anchor="middle">Google Speech API</text>
+  <rect class="v-node v-good" x="24" y="256" width="172" height="64" rx="8"/>
+  <text class="v-t" x="110" y="284" text-anchor="middle">Juist</text><text class="v-s" x="110" y="304" text-anchor="middle">servo opent de deur</text>
+  <rect class="v-node v-alert" x="404" y="256" width="172" height="64" rx="8"/>
+  <text class="v-t" x="490" y="284" text-anchor="middle">Fout</text><text class="v-s" x="490" y="304" text-anchor="middle">LED knippert, alarm</text>
+  <rect class="v-node" x="404" y="348" width="172" height="56" rx="8"/>
+  <text class="v-t" x="490" y="372" text-anchor="middle">Reset</text><text class="v-s" x="490" y="391" text-anchor="middle">knop op Pico, via MQTT</text>
+  <rect class="v-node v-soft-node" x="24" y="348" width="172" height="56" rx="8"/>
+  <text class="v-t" x="110" y="372" text-anchor="middle">Potentiometer</text><text class="v-s" x="110" y="391" text-anchor="middle">stelt de afstand in</text>
+</svg></div></div>
+        <figcaption><span class="label">Schema</span>Geen screenshot: zo loopt de logica van het deurslot.</figcaption>
+      </figure>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="deed-titel">
+      <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>Drie delen, alle drie in Python.</p></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De code</h3><p>De code die de sensoren uitleest en het scherm, de speaker, de servo en de led aanstuurt.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De logica</h3><p>Ik schreef de logica die beslist wat er gebeurt: licht of donker, codewoord juist of fout, en dan de deur open of het alarm aan.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>De integratie</h3><p>Ik bracht alle onderdelen samen tot één systeem: de sensoren, de Google Speech API, de resetknop op de Pico via MQTT, en de data via HTTPS naar InfluxDB.</p></li>
+      </ol>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="loop-titel">
+      <div class="d-kop"><h2 id="loop-titel">De IoT Value Loop</h2><p>Van meten tot handelen, in vijf stappen.</p></div>
+      <ol class="kaarten vijf">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Create</h3><p>Sensoren meten afstand en licht.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Communicate</h3><p>De data gaat via HTTPS naar InfluxDB.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Aggregate</h3><p>Is er iemand dichtbij?</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Analyze</h3><p>Codewoord vragen of alarm?</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">5</span><h3>Act</h3><p>Deur open, alarm, led en scherm.</p></li>
+      </ol>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="onderdelen-titel">
+      <div class="d-kop"><h2 id="onderdelen-titel">Wat erin zit</h2></div>
+      <ul class="tech groot">
+        <li>Raspberry Pi 5</li><li>Raspberry Pi Pico</li><li>Ultrasone sensor</li><li>I2C-lichtsensor</li><li>SPI-potentiometer</li><li>Google Speech API</li><li>RGB-led</li><li>Bluetooth-speaker</li><li>Servomotor</li><li>OLED-scherm (SPI)</li>
+      </ul>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="team-titel">
+      <div class="d-kop"><h2 id="team-titel">Het team</h2><p>Met vier, ieder met een eigen deel.</p></div>
+      <ul class="team-lijst">
+        <li><span class="avatar" aria-hidden="true">SM</span><div><b>Sakarie Mohamed</b><span>Teamleider</span></div></li>
+        <li><span class="avatar" aria-hidden="true">TW</span><div><b>Toby Willems</b><span>Hardware</span></div></li>
+        <li><span class="avatar" aria-hidden="true">QQ</span><div><b>Quinten Quick</b><span>Documentatie</span></div></li>
+        <li class="ik"><span class="avatar" aria-hidden="true">AD</span><div><b>Axel Daems, ik</b><span>Software</span></div></li>
+      </ul>
+    </section>
+
+    <section class="d-sectie d-beeldsectie" aria-labelledby="demo-titel">
+      <div class="d-kop"><h2 id="demo-titel">De demo</h2></div>
+      <figure class="figuur breed">
+        <div class="scherm video"><iframe src="https://www.youtube-nocookie.com/embed/W36IxBnhLQk" title="Demo van het slimme deurslot op YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption><span class="label">Video</span>De demo van het deurslot. <a href="https://youtu.be/W36IxBnhLQk" target="_blank" rel="noopener">Open op YouTube</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="resultaat-titel">
+      <div class="d-split">
+        <div class="d-tekst">
+          <div class="d-kop"><h2 id="resultaat-titel">Het resultaat</h2></div>
+          <p>Een werkend prototype in een doos: een deur met een OLED-scherm erboven en een ultrasone sensor eronder. In de video hierboven zie je het werken.</p>
+        </div>
+        <div class="d-tekst">
+          <p class="statement">Een werkend prototype.</p>
+        </div>
+      </div>
+    </section>
+
+    <a class="volgende roze" href="123inkt.html">
+      <span class="context">Volgend project</span>
+      <strong>Een eenvoudiger 123inkt.be</strong>
+      <span class="zin">In groep zochten we een gebruiksvriendelijker alternatief voor de webshop 123inkt.be.</span>
+      <span class="knop wit" aria-hidden="true">Bekijk het herontwerp</span>
+    </a>
+  </div>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-titel">
+    <div class="contact">
+      <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
+      <h2 id="contact-titel">Contacteer mij.</h2>
+      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <ul class="kanalen">
+        <li>
+          <span class="kanaal">E-mail</span>
+          <a class="adres" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">axel.daems@outlook.com</a>
+          <span class="kanaal-acties"><a class="knop zon" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">Mail me</a></span>
+        </li>
+        <li>
+          <span class="kanaal">LinkedIn</span>
+          <a class="adres" href="https://www.linkedin.com/in/axel-daems-630370376/" target="_blank" rel="noopener">linkedin.com/in/axel-daems-630370376</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Axel Daems, 2026</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

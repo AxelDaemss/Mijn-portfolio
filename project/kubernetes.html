@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="nl" class="geen-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webstack op Kubernetes · Axel Daems</title>
+<meta name="description" content="Een webstack van drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices. Project van Axel Daems, in ontwikkeling.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:title" content="Webstack op Kubernetes · Axel Daems">
+<meta property="og:description" content="Een webstack van drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices. Project van Axel Daems, in ontwikkeling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/project.css">
+</head>
+<body class="detail groen">
+<header class="kop">
+  <div class="wrap">
+    <a class="naam" href="../index.html">Axel Daems</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="../index.html#werk">Werk</a>
+      <a href="../index.html#over">Over mij</a>
+      <a class="knop zon" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="d-hero" aria-labelledby="titel">
+    <div class="wrap">
+      <div class="d-intro">
+        <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
+        <span class="context in in-0">In ontwikkeling, Linux Webservices</span>
+        <h1 id="titel" class="in in-1">Een webstack op Kubernetes</h1>
+        <p class="d-lead in in-2">Ik bouw een eigen Kubernetes-cluster en zet er een webstack op van drie containers: een frontend, een API en een database. De stack is van buitenaf bereikbaar via de Gateway API.</p>
+        <ul class="tech in in-2"><li>Docker</li><li>Kubernetes</li><li>FastAPI</li><li>PostgreSQL</li><li>Gateway API</li></ul>
+      </div>
+      <figure class="d-beeld in in-3">
+        <div class="scherm"><div class="inhoud"><svg class="v" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schema van de webstack. Een bezoeker komt via de Gateway API binnen in het Kubernetes-cluster. De gateway stuurt door naar de frontend, een webpagina in JavaScript, en naar de API. De frontend vraagt de naam op bij de API. De API haalt de naam uit de database en geeft ook het ID van de container terug.">
+  <defs><marker id="pijl-k8s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="v-ink" d="M0 0 L10 5 L0 10z"/></marker></defs>
+  <rect class="v-bg" x="0" y="0" width="600" height="400" rx="8"/>
+  <rect class="v-dash" x="24" y="100" width="552" height="290" rx="12"/>
+  <text class="v-s v-strong" x="40" y="126">Kubernetes-cluster</text>
+  <g class="v-arrows" marker-end="url(#pijl-k8s)">
+    <path d="M300 72 V130"/>
+    <path d="M300 188 V212 H140 V236"/>
+    <path d="M300 212 H460 V236"/>
+    <path d="M230 270 H368"/>
+    <path d="M460 302 V326"/>
+  </g>
+  <rect class="v-node" x="215" y="16" width="170" height="56" rx="8"/>
+  <text class="v-t" x="300" y="40" text-anchor="middle">Bezoeker</text><text class="v-s" x="300" y="60" text-anchor="middle">browser, van buitenaf</text>
+  <rect class="v-node" x="215" y="132" width="170" height="56" rx="8"/>
+  <text class="v-t" x="300" y="156" text-anchor="middle">Gateway</text><text class="v-s" x="300" y="176" text-anchor="middle">Gateway API</text>
+  <rect class="v-node" x="50" y="238" width="180" height="64" rx="8"/>
+  <text class="v-t" x="140" y="264" text-anchor="middle">Frontend</text><text class="v-s" x="140" y="284" text-anchor="middle">webpagina in JavaScript</text>
+  <text class="v-s" x="299" y="260" text-anchor="middle">vraagt de naam</text>
+  <rect class="v-node" x="370" y="238" width="180" height="64" rx="8"/>
+  <text class="v-t" x="460" y="264" text-anchor="middle">API</text><text class="v-s" x="460" y="284" text-anchor="middle">FastAPI</text>
+  <rect class="v-node" x="370" y="328" width="180" height="52" rx="8"/>
+  <text class="v-t" x="460" y="350" text-anchor="middle">Database</text><text class="v-s" x="460" y="369" text-anchor="middle">PostgreSQL</text>
+</svg></div></div>
+        <figcaption><span class="label">Schema</span>Geen screenshot: zo hangt de stack samen.</figcaption>
+      </figure>
+      <dl class="feiten in in-3">
+        <div><dt>Wat</dt><dd>Drie containers op een eigen cluster</dd></div>
+        <div><dt>Vak</dt><dd>Linux Webservices, Cloud &amp; Cybersecurity</dd></div>
+        <div><dt>Wanneer</dt><dd>2026-2027</dd></div>
+        <div><dt>Status</dt><dd>In ontwikkeling</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section class="d-sectie" aria-labelledby="waarom-titel">
+      <div class="d-split">
+        <div class="d-tekst">
+          <div class="d-kop"><h2 id="waarom-titel">Buiten mijn richting</h2></div>
+          <p>In Digital Innovation volg ik de richting App &amp; AI. Linux Webservices komt uit de richting Cloud &amp; Cybersecurity.</p>
+          <p>Hier bouw ik de plek waar een app op draait: containers, een cluster en de weg van buitenaf naar binnen.</p>
+        </div>
+        <div class="d-tekst">
+          <p class="statement">Drie containers op één cluster, bereikbaar van buitenaf.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="stack-titel">
+      <div class="d-kop"><h2 id="stack-titel">De drie containers</h2></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Frontend</h3><p>Een webserver die een webpagina in JavaScript toont. Verandert de layout, dan toont de container de nieuwe versie: vanzelf, of na een nieuwe build van de image.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>API</h3><p>Een service in FastAPI met twee endpoints: een die mijn naam uit de database haalt, en een die het ID van de container teruggeeft. Zo zie je welke container je vraag beantwoordde.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Database</h3><p>PostgreSQL bewaart de naam. Verandert hij in de database, dan staat de nieuwe naam op de webpagina na een refresh.</p></li>
+      </ol>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="stappen-titel">
+      <div class="d-kop"><h2 id="stappen-titel">In twee stappen</h2></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De stack in Docker</h3><p>Eerst draaien de drie containers samen in Docker.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De stack op Kubernetes</h3><p>Daarna draait dezelfde stack op een cluster met kind, microk8s of minikube, met een worker-node. Van buitenaf kom je binnen via de Gateway API.</p></li>
+      </ol>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="keuze-titel">
+      <div class="d-kop"><h2 id="keuze-titel">De tools</h2></div>
+      <ul class="kaarten">
+        <li class="kaart"><h3>FastAPI</h3><p>Een framework voor API's in Python. Python gebruikte ik ook voor het deurslot.</p></li>
+        <li class="kaart"><h3>PostgreSQL</h3><p>De database, in een eigen container.</p></li>
+      </ul>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="plan-titel">
+      <div class="d-kop"><h2 id="plan-titel">Wat ik nog doe</h2><p>Het vak loopt nog. Dit is mijn plan, in deze volgorde.</p></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Drie images</h3><p>Een Dockerfile voor de frontend en de API, en de officiële image voor PostgreSQL. Samen opstarten met Docker Compose.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Het cluster</h3><p>Een cluster met kind, met een worker-node. Per container een Deployment en een Service, en de naam en het wachtwoord van de database in een Secret.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Van buitenaf bereikbaar</h3><p>Een Gateway en een HTTPRoute volgens de Gateway API, die het verkeer naar de frontend en de API stuurt.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>De extra's</h3><p>Een health check die de API herstart, een tweede worker met de API verspreid over de nodes, HTTPS met cert-manager, en Prometheus en Grafana om het cluster op te volgen.</p></li>
+      </ol>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="extra-titel">
+      <div class="d-kop"><h2 id="extra-titel">Alle extra's in de opdracht</h2><p>Waar de opdracht extra punten voor geeft:</p></div>
+      <ul class="rol">
+        <li>HTTPS met een geldig, publiek certificaat, via cert-manager</li>
+        <li>Minstens twee workers, met de API verspreid over de nodes</li>
+        <li>Een health check die de API vanzelf herstart als hij niet gezond is</li>
+        <li>De resources en prestaties van het cluster opvolgen met Prometheus en Grafana</li>
+        <li>ArgoCD opzetten met een Helm chart, en de app automatisch uitrollen met GitOps</li>
+        <li>Een cluster met kubeadm: één controller en twee workers, met load balancing over de stack</li>
+      </ul>
+    </section>
+
+    <a class="volgende violet" href="mindrush.html">
+      <span class="context">Volgend project</span>
+      <strong>MindRush</strong>
+      <span class="zin">Een educatief webspel voor leerlingen uit de tweede graad.</span>
+      <span class="knop zon" aria-hidden="true">Bekijk MindRush</span>
+    </a>
+  </div>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-titel">
+    <div class="contact">
+      <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
+      <h2 id="contact-titel">Contacteer mij.</h2>
+      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <ul class="kanalen">
+        <li>
+          <span class="kanaal">E-mail</span>
+          <a class="adres" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">axel.daems@outlook.com</a>
+          <span class="kanaal-acties"><a class="knop zon" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">Mail me</a></span>
+        </li>
+        <li>
+          <span class="kanaal">LinkedIn</span>
+          <a class="adres" href="https://www.linkedin.com/in/axel-daems-630370376/" target="_blank" rel="noopener">linkedin.com/in/axel-daems-630370376</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Axel Daems, 2026</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

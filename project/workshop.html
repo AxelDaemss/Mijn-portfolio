@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="nl" class="geen-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Digital Workshop · Axel Daems</title>
+<meta name="description" content="The Digital Workshop, een webapplicatie voor werkorders en het magazijn van de werkplaats van Elektromechanica aan Thomas More. Project van Axel Daems, in ontwikkeling.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:title" content="The Digital Workshop · Axel Daems">
+<meta property="og:description" content="The Digital Workshop, een webapplicatie voor werkorders en het magazijn van de werkplaats van Elektromechanica aan Thomas More. Project van Axel Daems, in ontwikkeling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/project.css">
+</head>
+<body class="detail blauw">
+<header class="kop">
+  <div class="wrap">
+    <a class="naam" href="../index.html">Axel Daems</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="../index.html#werk">Werk</a>
+      <a href="../index.html#over">Over mij</a>
+      <a class="knop zon" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="d-hero" aria-labelledby="titel">
+    <div class="wrap">
+      <div class="d-intro">
+        <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
+        <span class="context in in-0">Alleen, in ontwikkeling</span>
+        <h1 id="titel" class="in in-1">The Digital Workshop</h1>
+        <p class="d-lead in in-2">Een webapplicatie voor de werkplaats van Elektromechanica aan Thomas More. Van een melding van een defect tot een gecontroleerde en afgesloten werkorder. Ik bouw ze alleen, in Laravel.</p>
+        <ul class="tech in in-2" aria-label="Gebruikt"><li>Laravel</li><li>PHP</li></ul>
+      </div>
+      <figure class="d-beeld in in-3">
+        <div class="scherm"><img class="vol" src="../img/workshop-werkorders.jpg" alt="De pagina Werkorders in de app, met testgegevens. Bovenaan een nieuwe melding: de lamp boven freesbank 2 flikkert, met de knoppen Werkorder maken en Afwijzen. Daaronder filters op status, zoals Te verdelen, In uitvoering en Te controleren, en een lijst werkorders met de machine, wie eraan werkt, de status, de kost en de uren." width="1600" height="958"></div>
+        <figcaption><span class="label">Screenshot</span>De werkorders, met een nieuwe melding bovenaan. Met testgegevens.</figcaption>
+      </figure>
+      <dl class="feiten in in-3">
+        <div><dt>Wat</dt><dd>Werkorders en magazijn in één webapp</dd></div>
+        <div><dt>Voor</dt><dd>Opleiding Elektromechanica, Thomas More</dd></div>
+        <div><dt>Wanneer</dt><dd>2026-2027</dd></div>
+        <div><dt>Team</dt><dd>Alleen</dd></div>
+        <div><dt>Status</dt><dd>In ontwikkeling</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section class="d-sectie" aria-labelledby="waarom-titel">
+      <div class="d-split">
+        <div class="d-tekst">
+          <div class="d-kop"><h2 id="waarom-titel">Waarom</h2></div>
+          <p>In de werkplaats van Elektromechanica voeren studenten onderhoud, herstellingen en productieopdrachten uit. Vandaag loopt het melden van defecten en het opvolgen van werk niet via één systeem.</p>
+          <p>Wat er kapot is, wie eraan werkt, welke onderdelen uit het magazijn genomen zijn en hoeveel uren erin kropen: dat is moeilijk terug te vinden.</p>
+        </div>
+        <div class="d-tekst">
+          <p class="statement">Iedereen meldt een probleem. De docent maakt er een werkorder van. Studenten voeren hem uit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="weg-titel">
+      <div class="d-kop"><h2 id="weg-titel">Van melding tot afgesloten werkorder</h2></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Melden</h3><p>Iedereen met een account meldt een defect in een paar seconden: wat er mis is, welke installatie en eventueel welk component. De zone vult zich vanzelf in.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Werkorder maken</h3><p>De docent zet een melding om in een werkorder, kiest de soort taak en wijst studenten toe.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Uitvoeren</h3><p>Studenten starten de klus, nemen onderdelen uit het magazijn en vullen per dag hun uren in.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Controleren</h3><p>De docent controleert uren en onderdelen, stuurt terug met een reden of sluit af. Dan ligt de kost vast: onderdelen plus uren maal uurtarief.</p></li>
+      </ol>
+    </section>
+
+
+    <section class="d-sectie" aria-labelledby="magazijn-titel">
+      <div class="d-kop"><h2 id="magazijn-titel">Het magazijn</h2><p>Elk onderdeel heeft een artikelnummer, een prijs, een voorraad en een vaste plaats in het magazijn.</p></div>
+      <ul class="kaarten">
+        <li class="kaart"><h3>Zoeken en reserveren</h3><p>Onderdelen zoeken, reserveren voor een werkorder en nemen.</p></li>
+        <li class="kaart"><h3>Voorraad vanzelf bij</h3><p>Voorraad en beschikbaarheid worden automatisch bijgewerkt.</p></li>
+        <li class="kaart"><h3>Tekorten apart</h3><p>Wat onder het minimum zakt, komt in een aparte lijst.</p></li>
+      </ul>
+    </section>
+
+    <section class="d-sectie d-beeldsectie">
+      <figure class="figuur breed">
+        <div class="scherm"><img class="vol" src="../img/workshop-magazijn.jpg" alt="De pagina Magazijn in de app, met testgegevens: een tabel met artikels zoals kogellagers, bouten en een hydraulisch filter, met locatie, voorraad in het magazijn, gereserveerd, beschikbaar, minimum en prijs. Artikels onder het minimum hebben een gekleurde rand. Bovenaan een tab Tekorten." width="1600" height="1024" loading="lazy"></div>
+        <figcaption><span class="label">Screenshot</span>Het magazijn, met de tekorten in een aparte tab. Met testgegevens.</figcaption>
+      </figure>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="model-titel">
+      <div class="d-kop"><h2 id="model-titel">Het datamodel</h2><p>De werkorder staat in het midden. Rond hem: de melding, de plaats in de werkplaats, de onderdelen, de uren en de geschiedenis.</p></div>
+      <figure class="figuur">
+        <div class="scherm"><a href="../img/workshop-datamodel.png"><img class="vol" src="../img/workshop-datamodel.png" alt="Het datamodel als ERD. Werkorder staat centraal, met relaties naar Melding, Zone, Installatie, Component, Onderdeellijn, Artikel, Toewijzing, Urenregistratie, Logregel en Gebruiker. Labo, Zone, Installatie en Component vormen de opbouw van de werkplaats. Onder het schema de twintig relaties R1 tot R20 in woorden." width="1579" height="1267" loading="lazy"></a></div>
+        <figcaption><span class="label">Schema</span>Het ERD van de app. Klik voor het volledige beeld.</figcaption>
+      </figure>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="rollen-titel">
+      <div class="d-kop"><h2 id="rollen-titel">Accounts en rollen</h2></div>
+      <ul class="kaarten">
+        <li class="kaart"><h3>Registreren</h3><p>Als student, docent of extern. De beheerder keurt nieuwe accounts goed en geeft een rol: gebruiker, technieker of beheerder.</p></li>
+        <li class="kaart"><h3>De werkplaats beheren</h3><p>Een verkenner met de opbouw labo, zone, installatie en component. Toevoegen, hernoemen, verplaatsen en verwijderen.</p></li>
+        <li class="kaart"><h3>Geschiedenis</h3><p>Per werkorder wordt elke stap bewaard, met naam en tijdstip.</p></li>
+      </ul>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="plan-titel">
+      <div class="d-kop"><h2 id="plan-titel">Waar ik sta, en wat ik nog doe</h2><p>Ik bouw de app alleen, en werk ze dit academiejaar volledig uit.</p></div>
+      <div class="d-split boven">
+        <div class="d-tekst">
+          <h3>Klaar</h3>
+      <ul class="rol">
+        <li>Het projectplan</li>
+        <li>Het datamodel, met de werkorder in het midden</li>
+        <li>De eerste schermen: de werkorders en het magazijn, met testgegevens</li>
+      </ul>
+        </div>
+        <div class="d-tekst">
+          <h3>Nog te doen</h3>
+      <ul class="rol">
+        <li>Accounts, registratie en de drie rollen</li>
+        <li>De volledige weg van melding tot afgesloten werkorder</li>
+        <li>Uren invullen per dag, en de controle door de docent</li>
+        <li>Reserveren en nemen uit het magazijn, met de voorraad die vanzelf bijwerkt</li>
+      </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="later-titel">
+      <div class="d-kop"><h2 id="later-titel">Als er tijd over is</h2></div>
+      <ul class="rol">
+        <li>Foto's of documenten bij een werkorder, zoals een foto van het defect of een handleiding</li>
+        <li>Klassen en groepen: een werkorder in één keer aan een hele klas toewijzen</li>
+        <li>Een overzicht van opgeloste werkorders, per periode, per soort taak en per installatie</li>
+      </ul>
+    </section>
+
+    <a class="volgende groen" href="kubernetes.html">
+      <span class="context">Volgend project</span>
+      <strong>Een webstack op Kubernetes</strong>
+      <span class="zin">Drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices.</span>
+      <span class="knop wit" aria-hidden="true">Bekijk de webstack</span>
+    </a>
+  </div>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-titel">
+    <div class="contact">
+      <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
+      <h2 id="contact-titel">Contacteer mij.</h2>
+      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <ul class="kanalen">
+        <li>
+          <span class="kanaal">E-mail</span>
+          <a class="adres" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">axel.daems@outlook.com</a>
+          <span class="kanaal-acties"><a class="knop zon" href="mailto:axel.daems@outlook.com?subject=Contact%20via%20je%20portfolio">Mail me</a></span>
+        </li>
+        <li>
+          <span class="kanaal">LinkedIn</span>
+          <a class="adres" href="https://www.linkedin.com/in/axel-daems-630370376/" target="_blank" rel="noopener">linkedin.com/in/axel-daems-630370376</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Axel Daems, 2026</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
