@@ -63,15 +63,18 @@
     </section>
 
     <section class="d-sectie" aria-labelledby="vraag-titel">
-      <div class="d-split">
-        <div class="d-tekst">
-          <div class="d-kop"><h2 id="vraag-titel">Het project</h2></div>
-          <p>Voor IoT Essentials bouwden we met vier een slim deurslot. Ieder had een eigen deel. Het mijne was de software.</p>
-          <p>De deur merkt dat er iemand nadert. Is het licht, dan vraagt ze om een codewoord. Is het donker, dan gaat het alarm altijd af.</p>
-        </div>
-        <div class="d-tekst">
-          <p class="statement">Een deur die merkt dat je eraan komt, en vraagt om een codewoord.</p>
-        </div>
+      <div class="d-tekst">
+        <div class="d-kop"><h2 id="vraag-titel">De opdracht</h2></div>
+        <p>Voor het vak IoT Essentials bouwden we met maximaal vier studenten een IoT-systeem dat gegevens meet, doorstuurt en analyseert, en op basis daarvan een actie uitvoert. We mochten zelf kiezen waarvoor we het systeem gebruikten, zolang alle verplichte onderdelen erin zaten.</p>
+        <p>Zo werkten we onder meer met een Raspberry Pi en Pico, verschillende sensoren, MQTT, AI, een motor en twee dashboards: één lokaal en één online.</p>
+        <p>Binnen het team was ik verantwoordelijk voor de software.</p>
+      </div>
+    </section>
+
+    <section class="d-sectie" aria-labelledby="idee-titel">
+      <div class="d-tekst">
+        <div class="d-kop"><h2 id="idee-titel">Ons idee: een slim deurslot</h2></div>
+        <p>We kozen voor een deur die merkt dat er iemand aankomt. Is het licht, dan vraagt ze om een codewoord dat je inspreekt. Is het donker, dan gaat het alarm altijd af.</p>
       </div>
     </section>
 
@@ -119,6 +122,16 @@
       </figure>
     </section>
 
+    <section class="d-sectie" aria-labelledby="eisen-titel">
+      <div class="d-kop"><h2 id="eisen-titel">Alle eisen erin</h2><p>Zo vulden we elke eis van de opdracht in.</p></div>
+      <ol class="kaarten">
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Meten</h3><p>Een ultrasone sensor merkt wie er nadert. Een lichtsensor via I2C meet of het licht of donker is. Met een potentiometer via SPI stel je de afstand in.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Twee platformen</h3><p>Een Raspberry Pi 5 stuurt alles aan. Op een Raspberry Pi Pico zit de resetknop voor het alarm.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Doorsturen en tonen</h3><p>De Pico praat via MQTT met de Pi. Het OLED-scherm boven de deur is het lokale dashboard, online gaat de data via HTTPS naar InfluxDB.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Analyseren en handelen</h3><p>De Google Speech API herkent het ingesproken codewoord. Een servomotor opent de deur, een RGB-led en een alarm reageren op een fout.</p></li>
+      </ol>
+    </section>
+
     <section class="d-sectie" aria-labelledby="deed-titel">
       <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>Drie delen, alle drie in Python.</p></div>
       <ol class="kaarten">
@@ -139,13 +152,6 @@
       </ol>
     </section>
 
-    <section class="d-sectie" aria-labelledby="onderdelen-titel">
-      <div class="d-kop"><h2 id="onderdelen-titel">Wat erin zit</h2></div>
-      <ul class="tech groot">
-        <li>Raspberry Pi 5</li><li>Raspberry Pi Pico</li><li>Ultrasone sensor</li><li>I2C-lichtsensor</li><li>SPI-potentiometer</li><li>Google Speech API</li><li>RGB-led</li><li>Bluetooth-speaker</li><li>Servomotor</li><li>OLED-scherm (SPI)</li>
-      </ul>
-    </section>
-
     <section class="d-sectie" aria-labelledby="team-titel">
       <div class="d-kop"><h2 id="team-titel">Het team</h2><p>Met vier, ieder met een eigen deel.</p></div>
       <ul class="team-lijst">
@@ -157,14 +163,9 @@
     </section>
 
     <section class="d-sectie" aria-labelledby="resultaat-titel">
-      <div class="d-split">
-        <div class="d-tekst">
-          <div class="d-kop"><h2 id="resultaat-titel">Het resultaat</h2></div>
-          <p>Een werkend prototype in een doos: een deur met een OLED-scherm erboven en een ultrasone sensor eronder. In de video hierboven zie je het werken.</p>
-        </div>
-        <div class="d-tekst">
-          <p class="statement">Een werkend prototype.</p>
-        </div>
+      <div class="d-tekst">
+        <div class="d-kop"><h2 id="resultaat-titel">Het resultaat</h2></div>
+        <p>Een werkend prototype in een doos: een deur met een OLED-scherm erboven en een ultrasone sensor eronder. In de video hierboven zie je het werken.</p>
       </div>
     </section>
 

@@ -33,6 +33,7 @@
 .d-kop p{margin:0; max-width:var(--measure-m); font-size:var(--text-l); color:var(--color-text-muted)}
 .d-tekst p{margin:0 0 var(--space-m); max-width:var(--measure-l); font-size:var(--text-l)}
 .d-tekst .rol{margin-top:var(--space-l)}
+.d-tekst .acties{margin-top:var(--space-xl)}
 .d-split{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--space-3xl); align-items:center}
 .d-split.boven{align-items:start}
 .d-split.boven h3{margin:0 0 var(--space-s); font:var(--weight-extrabold) var(--text-l)/var(--leading-heading) var(--font-heading)}
@@ -58,10 +59,7 @@
 .kaart > h3:first-child{margin-top:0}
 
 /* Eén grote zin: wat ik deed */
-.statement{position:relative; margin:0; padding:var(--space-2xl) var(--space-2xl) var(--space-2xl) calc(var(--space-2xl) + var(--space-xl)); background:var(--color-bg); border:var(--border) solid var(--color-border); border-radius:var(--radius-xl); box-shadow:var(--shadow-xl); font:var(--weight-bold) var(--text-quote)/var(--leading-heading) var(--font-heading); letter-spacing:var(--tracking-snug)}
-.team-lijst + .statement,.kaarten + .statement{margin-top:var(--space-2xl)}
 .kaarten + .figuur{margin-top:var(--space-3xl)}
-.statement::before{content:""; position:absolute; left:var(--space-xl); top:var(--space-2xl); bottom:var(--space-2xl); width:var(--space-xs); border-radius:var(--radius-pill); background:var(--project); border:var(--border-thin) solid var(--color-border)}
 
 /* TALL-stack: één tegel per letter */
 .letters{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:var(--space-m)}
@@ -99,7 +97,7 @@
 .figuur.telefoon .telefoons{max-width:var(--size-schema); margin-inline:auto}
 .figuur:is(.breed,.midden,.telefoon) figcaption{justify-content:center; text-align:center}
 .kaarten + .figuur.midden{margin-top:var(--space-4xl)}
-.figuur.midden + .figuur{margin-top:var(--space-4xl)}
+.figuur.midden + .figuur, .figuur.breed + .figuur{margin-top:var(--space-4xl)}
 .figuur.staand{width:100%; max-width:var(--size-photo-standing); justify-self:center}
 .figuur .scherm.smal{max-width:var(--size-shot)}
 .figuur .team-foto{max-width:var(--size-shot)}
@@ -149,9 +147,6 @@
   .lijst .kaart{display:block}
   .lijst .kaart h3{margin:var(--space-m) 0 var(--space-xs)}
   .letters{grid-template-columns:repeat(2, minmax(0,1fr))}
-  .statement{padding:var(--space-l) var(--space-l) var(--space-l) calc(var(--space-l) + var(--space-l))}
-  .statement::before{left:var(--space-m); top:var(--space-l); bottom:var(--space-l)}
-  .statement{border-radius:var(--radius-xl-mobile)}
   .volgende{grid-template-columns:auto minmax(0,1fr); grid-template-areas:"kleur context" "kleur titel" "kleur zin" "kleur knop"; margin-top:var(--space-5xl)}
   .volgende .knop{justify-self:start; margin-top:var(--space-m)}
   .detail .contact{padding:var(--space-xl) var(--space-l)}

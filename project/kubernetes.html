@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Webstack op Kubernetes · Axel Daems</title>
-<meta name="description" content="Een webstack van drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices. Project van Axel Daems, in ontwikkeling.">
+<meta name="description" content="Een webstack van drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices. Project van Axel Daems.">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
 <meta property="og:title" content="Webstack op Kubernetes · Axel Daems">
-<meta property="og:description" content="Een webstack van drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices. Project van Axel Daems, in ontwikkeling.">
+<meta property="og:description" content="Een webstack van drie containers op een eigen Kubernetes-cluster, voor het vak Linux Webservices. Project van Axel Daems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -34,9 +34,9 @@
     <div class="wrap">
       <div class="d-intro">
         <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
-        <span class="context in in-0">In ontwikkeling, Linux Webservices</span>
+        <span class="context in in-0">Linux Webservices</span>
         <h1 id="titel" class="in in-1">Een webstack op Kubernetes</h1>
-        <p class="d-lead in in-2">Ik bouw een eigen Kubernetes-cluster en zet er een webstack op van drie containers: een frontend, een API en een database. De stack is van buitenaf bereikbaar via de Gateway API.</p>
+        <p class="d-lead in in-2">Ik bouwde een eigen Kubernetes-cluster en zette er een webstack op van drie containers: een frontend, een API en een database. De stack was van buitenaf bereikbaar via de Gateway API.</p>
         <ul class="tech in in-2"><li>Docker</li><li>Kubernetes</li><li>FastAPI</li><li>PostgreSQL</li><li>Gateway API</li></ul>
       </div>
       <figure class="d-beeld in in-3">
@@ -70,7 +70,7 @@
         <div><dt>Wat</dt><dd>Drie containers op een eigen cluster</dd></div>
         <div><dt>Vak</dt><dd>Linux Webservices, Cloud &amp; Cybersecurity</dd></div>
         <div><dt>Wanneer</dt><dd>2026-2027</dd></div>
-        <div><dt>Status</dt><dd>In ontwikkeling</dd></div>
+        <div><dt>Status</dt><dd>Afgerond</dd></div>
       </dl>
     </div>
   </section>
@@ -78,15 +78,11 @@
   <div class="wrap">
 
     <section class="d-sectie" aria-labelledby="waarom-titel">
-      <div class="d-split">
-        <div class="d-tekst">
-          <div class="d-kop"><h2 id="waarom-titel">Buiten mijn richting</h2></div>
-          <p>In Digital Innovation volg ik de richting App &amp; AI. Linux Webservices komt uit de richting Cloud &amp; Cybersecurity.</p>
-          <p>Hier bouw ik de plek waar een app op draait: containers, een cluster en de weg van buitenaf naar binnen.</p>
-        </div>
-        <div class="d-tekst">
-          <p class="statement">Drie containers op één cluster, bereikbaar van buitenaf.</p>
-        </div>
+      <div class="d-tekst">
+        <div class="d-kop"><h2 id="waarom-titel">Buiten mijn richting</h2></div>
+        <p>In Digital Innovation volg ik de richting App &amp; AI, met alle vakken die daarbij horen.</p>
+        <p>Infrastructuur interesseert me ook sterk: hoe je een applicatie laat opschalen en hoe je ze beveiligt. Daarom volg ik er puur uit interesse een vak bij uit de richting Cloud &amp; Cybersecurity: Linux Webservices.</p>
+        <p>Voor dit vak kreeg ik een project: een webstack van drie containers bouwen, een frontend, een API en een database. Eerst draaiden ze samen in Docker, daarna op een Kubernetes-cluster dat ik zelf opzette.</p>
       </div>
     </section>
 
@@ -102,9 +98,16 @@
     <section class="d-sectie" aria-labelledby="stappen-titel">
       <div class="d-kop"><h2 id="stappen-titel">In twee stappen</h2></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De stack in Docker</h3><p>Eerst draaien de drie containers samen in Docker.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De stack op Kubernetes</h3><p>Daarna draait dezelfde stack op een cluster met kind, microk8s of minikube, met een worker-node. Van buitenaf kom je binnen via de Gateway API.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De stack in Docker</h3><p>Eerst draaiden de drie containers samen in Docker.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De stack op Kubernetes</h3><p>Daarna draaide dezelfde stack op een cluster met kind, met een worker-node. Van buitenaf kwam je binnen via de Gateway API.</p></li>
       </ol>
+    </section>
+
+    <section class="d-sectie d-beeldsectie">
+      <figure class="figuur breed">
+        <div class="foto"><img src="../img/kubernetes-bord.jpg" alt="Een schets in rode en groene stift op een whiteboard. Een bezoeker komt via een Gateway binnen bij een Service, die het verzoek verdeelt over twee pods met een webserver. Een tweede Service, als loadbalancer, verdeelt de verzoeken over twee pods met de API. Bovenaan staat deployment.yaml, dat de pods aanmaakt. Rechts een cluster met twee workers." width="1400" height="822" loading="lazy"></div>
+        <figcaption><span class="label">Foto</span>Een schets op het bord: van de bezoeker via de Gateway en de Services naar de pods, verdeeld over twee workers.</figcaption>
+      </figure>
     </section>
 
     <section class="d-sectie" aria-labelledby="keuze-titel">
@@ -116,25 +119,12 @@
     </section>
 
     <section class="d-sectie" aria-labelledby="plan-titel">
-      <div class="d-kop"><h2 id="plan-titel">Wat ik nog doe</h2><p>Het vak loopt nog. Dit is mijn plan, in deze volgorde.</p></div>
+      <div class="d-kop"><h2 id="plan-titel">Hoe ik het bouwde</h2></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Drie images</h3><p>Een Dockerfile voor de frontend en de API, en de officiële image voor PostgreSQL. Samen opstarten met Docker Compose.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Het cluster</h3><p>Een cluster met kind, met een worker-node. Per container een Deployment en een Service, en de naam en het wachtwoord van de database in een Secret.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Van buitenaf bereikbaar</h3><p>Een Gateway en een HTTPRoute volgens de Gateway API, die het verkeer naar de frontend en de API stuurt.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>De extra's</h3><p>Een health check die de API herstart, een tweede worker met de API verspreid over de nodes, HTTPS met cert-manager, en Prometheus en Grafana om het cluster op te volgen.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Drie images</h3><p>Ik schreef een Dockerfile voor de frontend en de API, en gebruikte de officiële image voor PostgreSQL. Met Docker Compose startten ze samen op.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Het cluster</h3><p>Een cluster met kind, met een worker-node. Per container maakte ik een Deployment en een Service, en de naam en het wachtwoord van de database zette ik in een Secret.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Van buitenaf bereikbaar</h3><p>Een Gateway en een HTTPRoute volgens de Gateway API stuurden het verkeer naar de frontend en de API.</p></li>
       </ol>
-    </section>
-
-    <section class="d-sectie" aria-labelledby="extra-titel">
-      <div class="d-kop"><h2 id="extra-titel">Alle extra's in de opdracht</h2><p>Waar de opdracht extra punten voor geeft:</p></div>
-      <ul class="rol">
-        <li>HTTPS met een geldig, publiek certificaat, via cert-manager</li>
-        <li>Minstens twee workers, met de API verspreid over de nodes</li>
-        <li>Een health check die de API vanzelf herstart als hij niet gezond is</li>
-        <li>De resources en prestaties van het cluster opvolgen met Prometheus en Grafana</li>
-        <li>ArgoCD opzetten met een Helm chart, en de app automatisch uitrollen met GitOps</li>
-        <li>Een cluster met kubeadm: één controller en twee workers, met load balancing over de stack</li>
-      </ul>
     </section>
 
     <a class="volgende violet" href="mindrush.html">

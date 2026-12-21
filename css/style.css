@@ -65,7 +65,6 @@ main{overflow-x:clip; padding-bottom:var(--space-3xl)}
 
 /* Vormen (alleen decoratie) */
 .vorm{position:absolute; z-index:-1; pointer-events:none}
-.vorm.cirkel{width:var(--size-shape-circle); aspect-ratio:1; border-radius:var(--radius-round); background:var(--color-pop); right:calc(var(--size-shape-circle) * -.28); top:calc(var(--size-shape-circle) * -.33)}
 .vorm.kronkel{color:var(--color-text); right:12%; bottom:calc(var(--space-3xl) * -1); width:var(--size-squiggle)}
 
 /* Strook met tools */
@@ -164,7 +163,6 @@ svg.v .v-cursor{fill:var(--color-text); stroke:none}
 .portret, .naast-foto{justify-self:center; width:var(--size-about-photo); max-width:100%}
 .portret{display:block; height:auto; border:var(--border) solid var(--color-border); border-radius:var(--radius-l); box-shadow:var(--shadow-l); background:var(--color-bg)}
 .naast-foto{grid-column:1; grid-row:2}
-.naast-foto .bijschrift{font-size:var(--text-xs); margin:var(--space-s) var(--space-3xs) 0}
 
 /* Contact */
 .contact{margin:var(--space-6xl) 0 0; background:var(--color-text); color:var(--color-on-dark); border-radius:var(--radius-xl); padding:var(--space-contact); position:relative; overflow:hidden}
@@ -219,7 +217,6 @@ svg.v .v-cursor{fill:var(--color-text); stroke:none}
   .hero{padding:var(--space-l) 0 var(--space-4xl)}
   .spel-kaart{padding:var(--space-s); box-shadow:var(--shadow-hover)}
   .spel-overlay{inset:var(--space-s); padding:var(--space-m)}
-  .vorm.cirkel{width:var(--size-shape-circle-mobile); right:calc(var(--space-m) * -1)}
   .project{box-shadow:var(--shadow-hover); border-radius:var(--radius-xl-mobile)}
     .sectie{padding-top:var(--space-5xl)}
   .contact{border-radius:var(--radius-xl-mobile)}

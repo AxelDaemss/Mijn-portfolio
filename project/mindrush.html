@@ -36,7 +36,7 @@
         <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
         <span class="context in in-0">Groepsproject, eerste jaar</span>
         <h1 id="titel" class="in in-1">MindRush</h1>
-        <p class="d-lead in in-2">Een educatief webspel voor leerlingen uit de tweede graad. Een quiz en een spel in één: je beweegt naar het juiste antwoord en ontwijkt onderweg obstakels. In een team van vier nam ik vooral de frontend: ik tekende het spel met de Canvas API.</p>
+        <p class="d-lead in in-2">Een quiz die je speelt als een spel, voor leerlingen uit de tweede graad. Het idee kwam van mij. Met een team van vier werkten we het uit, en ik nam vooral de frontend en de technische werking van het spel.</p>
         <ul class="tech in in-2" aria-label="Gebruikt"><li>JavaScript</li><li>Canvas API</li><li>Firebase</li><li>Vercel</li><li>Scrum</li></ul>
         <div class="acties in in-3"><a class="knop zon" href="https://mind-rush.vercel.app" target="_blank" rel="noopener">Speel MindRush</a></div>
       </div>
@@ -58,32 +58,35 @@
     <section class="d-sectie" aria-labelledby="vraag-titel">
       <div class="d-split">
         <div class="d-tekst">
-          <div class="d-kop"><h2 id="vraag-titel">Het idee</h2></div>
-          <p>MindRush is een groepsproject voor Skills Integration Lab, in het tweede semester van mijn eerste jaar.</p>
-          <p>Een leerkracht stelt zelf de vragen, de tijd per vraag en het aantal startlevens in.</p>
+          <div class="d-kop"><h2 id="vraag-titel">Van opdracht tot idee</h2></div>
+          <p>Voor het vak Skills Integration Lab kregen we in het tweede semester van ons eerste jaar een open opdracht: bedenk iets waarmee leerlingen uit het middelbaar hun leerstof effectiever verwerken.</p>
+          <p>Mijn voorstel was MindRush: een quiz die je niet invult, maar speelt. Het juiste antwoord kennen is niet genoeg, je moet het ook halen. Ik kon mijn groep overtuigen, en met vier werkten we het idee uit tot een werkend spel.</p>
+          <p>De leerkracht maakt de vragen. De leerlingen spelen ze.</p>
         </div>
-        <div class="d-tekst">
-          <p class="statement">Een quiz en een spel in één.</p>
-        </div>
+        <figure class="figuur">
+          <div class="foto"><img src="../img/mindrush-presentatie.jpg" alt="Het team staat voor een projectiescherm in een klaslokaal en stelt MindRush voor. Op het scherm het inlogscherm van MindRush met het logo, een veld voor e-mailadres en wachtwoord, en de knoppen Inloggen, Registreren en Inloggen met Google. Een van ons wijst naar het scherm, vooraan zit een docent achter een laptop." width="1600" height="724" loading="lazy"></div>
+          <figcaption><span class="label">Foto</span>We stellen MindRush voor in de klas, met het inlogscherm op het grote scherm.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="d-sectie" aria-labelledby="spel-titel">
-      <div class="d-kop"><h2 id="spel-titel">Hoe het spel werkt</h2></div>
+      <div class="d-kop"><h2 id="spel-titel">Hoe het spel werkt</h2><p>Van de eerste vraag tot het einde van het spel.</p></div>
       <ol class="kaarten">
-          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Beweeg naar het juiste antwoord</h3><p>Je beweegt met de muis naar het vak met het juiste antwoord.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Ontwijk de obstakels</h3><p>Onderweg ontwijk je obstakels. Een botsing kost een leven.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Vijf levens</h3><p>Je start met vijf levens. Een juist antwoord geeft een leven, een fout antwoord of een botsing kost er een.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De leerkracht zet het klaar</h3><p>Die kiest de vragen, de tijd per vraag en het aantal levens waarmee je start, en opent een sessie voor de klas.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Er verschijnt een vraag</h3><p>Bovenaan staat de vraag, met links je levens en rechts je score. In het speelveld liggen de mogelijke antwoorden als vakken.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Haal het juiste antwoord</h3><p>Met de muis stuur je je speler naar het juiste vak en ontwijk je de obstakels. Juist geeft een leven terug. Een fout antwoord of een botsing kost er een.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Tot het einde</h3><p>Zo gaat het verder, vraag na vraag, tot alle vragen beantwoord zijn of tot je levens op zijn.</p></li>
       </ol>
     </section>
 
     <section class="d-sectie" aria-labelledby="deed-titel">
-      <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>In een team van vier nam ik vooral de frontend.</p></div>
+      <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>In een team van vier werkte ik vooral aan de frontend en de technische werking van het spel.</p></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Het spel</h3><p>Ik tekende het spel met de Canvas API. Een game loop met requestAnimationFrame tekent elke frame de speler, de antwoordvakken en de obstakels opnieuw.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Collision detection</h3><p>Ik schreef de collision detection: de code die bepaalt of de speler een obstakel of een antwoordvak raakt.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>JSON-import en -export</h3><p>Ik bouwde de import en export van vragen als JSON. Zo bewaart een leerkracht een vragenpakket en laadt hij het later weer in.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Firebase, met Matteo</h3><p>Samen met Matteo koppelde ik de app aan Firebase: Firestore als database, Firebase Auth voor de accounts.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Het speelveld</h3><p>Ik tekende het hele spel met de Canvas API. Een game loop tekent het speelveld vele keren per seconde opnieuw, zodat je speler en de obstakels vloeiend bewegen.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Raken of ontwijken</h3><p>Ik schreef de collision detection: de code die bij elke stap nagaat of je speler een obstakel of een antwoordvak raakt. Daarop beslist het spel of je een leven wint of verliest.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Vragen bewaren</h3><p>Een leerkracht kan een reeks vragen opslaan als JSON-bestand en later opnieuw inladen. Zo hoef je dezelfde vragen geen twee keer te maken. Die import en export bouwde ik.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Accounts en opslag, met Matteo</h3><p>Samen met Matteo koppelde ik de app aan Firebase. Leerkrachten loggen in met een account, en de gegevens staan in een online database.</p></li>
       </ol>
     </section>
 
@@ -91,47 +94,20 @@
       <div class="d-split omgekeerd">
         <div class="d-tekst">
           <div class="d-kop"><h2 id="leerkracht-titel">Voor de leerkracht</h2></div>
-          <p>Achter het spel zit een beheermodule. Daarmee stelt een leerkracht het spel in voor de klas.</p>
+          <p>Achter het spel zit een beheermodule. In de instellingen zet een leerkracht het spel klaar voor de klas, zonder iets te programmeren.</p>
           <ul class="rol">
-            <li>Vragen maken, aanpassen en verwijderen</li>
-            <li>De tijd per vraag en het aantal startlevens instellen</li>
-            <li>Vragenpakketten als JSON importeren en exporteren</li>
+            <li>Het aantal levens kiezen waarmee iedereen start</li>
+            <li>Vragen toevoegen, aanpassen en verwijderen, met twee tot vier antwoorden en het juiste aangevinkt</li>
+            <li>Per vraag de tijd in seconden instellen</li>
+            <li>De vragen exporteren als JSON en later weer importeren</li>
             <li>Een sessie voor de leerlingen aanmaken</li>
           </ul>
+          <div class="acties"><a class="knop zon" href="https://mind-rush.vercel.app" target="_blank" rel="noopener">Probeer MindRush</a></div>
         </div>
-        <figure class="figuur">
-          <div class="scherm"><img class="vol" src="../img/mindrush-start.jpg" alt="Startscherm van MindRush met de knoppen Start Spel, Maak Sessie voor leerlingen, Mijn Sessies en Beheer en Instellingen" width="1080" height="840" loading="lazy"></div>
-          <figcaption><span class="label">Screenshot</span>Het startscherm, met de sessies voor leerkrachten.</figcaption>
+        <figure class="figuur staand">
+          <div class="scherm"><img class="vol" src="../img/mindrush-instellingen.jpg" alt="De instellingen van MindRush: een veld Start levens met 3, de vragenlijst, en een formulier Nieuwe vraag toevoegen met een vraag, de tijd in seconden en vier antwoorden waarvan je het juiste aanvinkt. Onderaan knoppen om JSON te exporteren en te importeren, Opslaan en terug, en Wissen." width="843" height="1215" loading="lazy"></div>
+          <figcaption><span class="label">Screenshot</span>De instellingen, waar een leerkracht de vragen en de levens beheert.</figcaption>
         </figure>
-      </div>
-    </section>
-
-    <section class="d-sectie" aria-labelledby="keuze-titel">
-      <div class="d-kop"><h2 id="keuze-titel">De tools</h2></div>
-      <ul class="kaarten">
-        <li class="kaart"><h3>Canvas API</h3><p>Het spel staat op één canvas. De game loop tekent het elke frame opnieuw.</p></li>
-        <li class="kaart"><h3>Firebase</h3><p>Firestore bewaart de gegevens, Firebase Auth regelt de accounts.</p></li>
-        <li class="kaart"><h3>Vercel</h3><p>Daar staat het spel online, op mind-rush.vercel.app.</p></li>
-      </ul>
-    </section>
-
-    <section class="d-sectie d-beeldsectie">
-      <figure class="figuur breed">
-        <div class="foto"><img src="../img/mindrush-presentatie.jpg" alt="Het team staat voor een projectiescherm in een klaslokaal en stelt MindRush voor. Op het scherm het inlogscherm van MindRush met het logo, een veld voor e-mailadres en wachtwoord, en de knoppen Inloggen, Registreren en Inloggen met Google. Een van ons wijst naar het scherm, vooraan zit een docent achter een laptop." width="1600" height="724" loading="lazy"></div>
-        <figcaption><span class="label">Foto</span>We stellen MindRush voor in de klas, met het inlogscherm op het grote scherm.</figcaption>
-      </figure>
-    </section>
-
-    <section class="d-sectie" aria-labelledby="resultaat-titel">
-      <div class="d-split">
-        <div class="d-tekst">
-          <div class="d-kop"><h2 id="resultaat-titel">Het resultaat</h2></div>
-          <p>Een werkende proof of concept, online op mind-rush.vercel.app.</p>
-          <p>De mini-versie bovenaan deze portfolio is gebaseerd op MindRush.</p>
-        </div>
-        <div class="d-tekst">
-          <p class="statement">Het staat online. Je kan het spelen.</p>
-        </div>
       </div>
     </section>
 
