@@ -44,6 +44,12 @@ Structuur en wat er in elke sectie komt: zie content.md. De teksten zelf staan i
 - AI zette elke screenshot in een nagemaakt browservenster met drie gekleurde bolletjes en een adresbalk. Dat oogt als een template. Een screenshot staat nu gewoon in een rand
 - AI zette een gele markeerstift achter elke titel, kantelde alle kaarten en gaf elk kaartje een andere pastelkleur. Te druk voor een werkgever. Titels zonder markeerstift, kaarten recht en wit, het nummer in de kleur van het project
 - AI zette witte tekst op roze. Te weinig contrast: op roze staat altijd inkt
+- AI begon een projectpagina met wat het project doet. De lezer wist niet waarom het bestond. Nu eerst de opdracht (vak, stage of klant), dan het idee, dan wat ik deed. Een demo staat zo hoog mogelijk
+- AI zette in elke sectie een kader met één grote zin. Dat oogde als AI. Naast tekst staat een echte foto of screenshot, of de tekst staat alleen
+- AI schreef "hij" voor een leerkracht, jobcoach of werkzoeker. Schrijf neutraal: "de leerkracht", "die", "ze" voor een ding
+- AI schreef "Ik bouwde het deel dat…". Dat klonk alsof ik niets anders deed. Bij een groepsproject: "Eén van de belangrijkste functies die ik maakte"
+- In screenshots stonden een lokaalnummer en een privé-e-mailadres. Die werk ik weg voor een beeld op de site komt
+- De adressen bij contact waren maar 21 px hoog. Elke link die geen deel is van een zin, is minstens `--size-target` hoog
 
 ## Schrijfstijl
 
@@ -72,7 +78,6 @@ content.md beschrijft wat er in een sectie komt, niet de letterlijke teksten: di
 - `css/style.css`: de componenten. Gebruikt alleen `var(--…)` uit tokens.css
 - `css/project.css`: alleen voor de projectpagina's in `project/`
 - `js/main.js`: alleen voor interactie
-- Open plekken (e-mail, links, cv) staan als `<!-- invullen -->`-commentaar in de HTML en in content.md onder "Ontbreekt nog"
 
 ### Als iets misgaat
 

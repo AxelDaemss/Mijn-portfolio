@@ -171,7 +171,7 @@ svg.v .v-cursor{fill:var(--color-text); stroke:none}
 .contact .kanalen{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:auto auto auto; justify-content:start; gap:var(--space-m) var(--space-l)}
 .contact .kanalen li{display:grid; grid-template-columns:subgrid; grid-column:1 / -1; align-items:center}
 .contact .kanaal{font:var(--weight-semibold) var(--text-s)/var(--leading-snug) var(--font-heading); color:var(--color-on-dark-muted)}
-.contact .adres{font:var(--weight-semibold) var(--text-l)/var(--leading-snug) var(--font-body); color:var(--color-on-dark); overflow-wrap:anywhere}
+.contact .adres{display:inline-flex; align-items:center; min-height:var(--size-target); font:var(--weight-semibold) var(--text-l)/var(--leading-snug) var(--font-body); color:var(--color-on-dark); overflow-wrap:anywhere}
 .contact .kanaal-acties{display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-s)}
 .contact :focus-visible{outline-color:var(--color-highlight)}
 .contact .knop{border-color:var(--color-highlight); box-shadow:var(--shadow-contact)}

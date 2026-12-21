@@ -151,3 +151,4 @@
   .volgende .knop{justify-self:start; margin-top:var(--space-m)}
   .detail .contact{padding:var(--space-xl) var(--space-l)}
 }
+.d-tekst .rol + p{margin-top:var(--space-l)}

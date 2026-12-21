@@ -1,223 +1,209 @@
-# Ontwerpverslag · Portfolio Axel Daems
+# Ontwerpverslag: mijn portfolio
 
-Opdracht: Start je eigen project (UI/UX, individuele opdracht)
-Route: site in code, gewone HTML, CSS en JavaScript
-Student: Axel Daems, Digital Innovation, Thomas More Geel
-
-Alle beelden staan in `verslag-beelden/`. Het zijn screenshots van de echte pagina's, gemaakt in Chrome
-op 1280 px (desktop), 375 px (gsm) en 320 px (kleine gsm). De beelden met "Voor" komen uit vroegere versies.
-Twee beelden bij vraag 4 zijn nagebouwd: dezelfde pagina van nu, met de regel die de fout oploste even uitgezet.
-
----
+Axel Daems, Digital Innovation, Thomas More Geel
+UI/UX, individuele opdracht. Ik bouwde de site in code: gewone HTML, CSS en JavaScript.
 
 ## 1. Voor wie is de site, en wat moet die bezoeker kunnen doen?
 
-**Voor wie.** Werkgevers, recruiters en stagebegeleiders in webontwikkeling. Ze krijgen de link
-in een mail of een cv en willen in een paar minuten zien wat ik kan.
+Ik maak deze site voor werkgevers, recruiters en stagebegeleiders in webontwikkeling. Ik wil er een stage of een job mee vinden. Ze krijgen de link in een mail of op mijn cv, en ze hebben maar een paar minuten.
 
-**Wat ik wil bereiken.** Een stage of job in webontwikkeling.
+In die paar minuten moeten ze drie dingen kunnen. Zien wie ik ben en wat ik studeer. Een project openen en lezen wat ik daar zelf aan deed, los van de rest van het team. En contact opnemen zonder te zoeken.
 
-**Wat de bezoeker moet kunnen doen:**
-
-1. Meteen zien wie ik ben en wat ik studeer.
-2. Een project openen en lezen wat ik er zelf aan deed, los van wat het team deed.
-3. Contact met me opnemen, zonder te zoeken.
-
-Daaruit volgen de regels voor elke pagina: mijn naam is de titel, alleen echte projecten met echte beelden,
-per project wat ik deed, en contact staat onderaan elke pagina en altijd in het menu.
-
----
+Daarom is mijn naam de titel van de site, staan er alleen echte projecten met echte beelden, en staat contact onderaan elke pagina en altijd in het menu.
 
 ## 2. Welke richtingen verkende ik, en waarom koos ik deze?
 
-### Ronde 1: vier ideeën, zonder inhoud
+### Ronde 1: vier ideeën
 
-Elke richting vertrok vanuit een ander idee: een site die zichzelf annoteert (A), een telefoon waar je
-doorheen tikt (B), een lijst die je filtert (C) en een logboek (D).
+Mijn eerste ronde ging mis. Ik liet vier ideeën uitwerken: een site die zichzelf uitlegt, een telefoon waar je doorheen tikt, een lijst die je filtert en een logboek. Maar ik had nog geen inhoud gegeven, dus overal stond "invullen". Het waren eigenlijk wireframes.
 
-![Ronde 1: vier ideeën naast elkaar](verslag-beelden/ronde1-vier-ideeen.jpg)
+| A: een site die zichzelf uitlegt                   | B: een telefoon waar je doorheen tikt             |
+| -------------------------------------------------- | ------------------------------------------------- |
+| ![Idee A](verslag-beelden/ronde1-a-blauwdruk.jpg)  | ![Idee B](verslag-beelden/ronde1-b-prototype.jpg) |
+| **C: een lijst die je filtert**                    | **D: een logboek**                                |
+| ![Idee C](verslag-beelden/ronde1-c-inventaris.jpg) | ![Idee D](verslag-beelden/ronde1-d-logboek.jpg)   |
 
-Ik had toen nog geen echte inhoud gegeven. Je ziet het: overal "invullen", "Foto invullen",
-projecten zonder titel. Het leken wireframes. Ik ben opnieuw begonnen, nu met eerst alle inhoud:
-mijn projecten, mijn rol per project en mijn eigen screenshots.
+### Ronde 2: drie richtingen
 
-### Ronde 2: drie stijlen, met echte inhoud
+Ik ben opnieuw begonnen, en deze keer eerst met de inhoud: mijn projecten, wat ik in elk project deed, en mijn eigen screenshots. Dat schreef ik in `content.md`. Daarin staat welke secties de site heeft, in welke volgorde, en waarom. Het werk komt bijvoorbeeld voor Over mij, omdat een werkgever eerst wil zien wat ik kan en pas daarna wie ik ben.
 
-Stijl, kleuren en lettertypes zocht ik met de skill ui-ux-pro-max. De eerste versies waren niet goed:
+Met die inhoud zocht ik drie richtingen met de skill ui-ux-pro-max. Ze hebben alle drie dezelfde inhoud en dezelfde indeling, en verschillen alleen in stijl. Zo kan ik ze eerlijk vergelijken.
 
-![Eerste versies van ronde 2](verslag-beelden/ronde2-eerste-versies.jpg)
+- Richting 1 is kleurrijk en speels. Elk project heeft een eigen felle kleur, en in de hero speel je een mini-versie van MindRush.
+- Richting 2 is strak en wit, met één blauwe kleur. In de hero klik je met knoppen door screenshots van mijn projecten.
+- Richting 3 is donker, met één amberkleur. In de hero staat een collage van drie projectbeelden.
 
-- Richting 2, versie 1: mijn naam vulde het hele scherm. Je zag geen werk zonder te scrollen.
-- Richting 2, versie 2: een vaste zijkolom, alles dicht op elkaar.
-- Richting 3, versie 1: een bento-grid met een "AD"-logo, cijfertegels ("Projecten 5") en een schets in plaats van een screenshot.
+| Richting 1: kleurrijk en speels | Richting 2: strak en modern | Richting 3: donker |
+|---|---|---|
+| ![Richting 1 op desktop](verslag-beelden/richting1-desktop.jpg) | ![Richting 2 op desktop](verslag-beelden/richting2-desktop.jpg) | ![Richting 3 op desktop](verslag-beelden/richting3-desktop.jpg) |
+| ![Richting 1 op gsm](verslag-beelden/richting1-gsm.jpg) | ![Richting 2 op gsm](verslag-beelden/richting2-gsm.jpg) | ![Richting 3 op gsm](verslag-beelden/richting3-gsm.jpg) |
 
-Ik liet richting 2 en 3 opnieuw opbouwen met de opbouw van richting 1: ruime secties en grote projectblokken.
-Zo hebben ze nu alle drie dezelfde inhoud en verschillen ze alleen in stijl. Dat maakt de vergelijking eerlijk.
+### Waarom richting 1
 
-### De drie richtingen naast elkaar
+Ik koos richting 1, omdat ze het beste past bij wat mijn bezoeker moet kunnen: in een paar minuten zien wat ik kan.
 
-![De drie richtingen op desktop](verslag-beelden/drie-richtingen-desktop.jpg)
+In richting 1 speel je een kleine versie van MindRush, met vijf vragen over mij. MindRush is mijn sterkste project. Je ziet dus niet alleen een beeld van mijn werk, je probeert het zelf. In richting 2 en 3 kijk je naar mijn werk, maar je doet niets.
 
-![De drie richtingen op gsm](verslag-beelden/drie-richtingen-gsm.jpg)
+Richting 1 geeft ook elk project een eigen kleur. Zo houd je zeven projecten uit elkaar, ook als je snel scrolt. In richting 2 en 3 hebben alle projecten dezelfde kleur.
 
-| | 1 · Kleurrijk en speels | 2 · Strak en modern | 3 · Donker en verfijnd |
-|---|---|---|---|
-| Kleur | Fel: violet, geel, mint, roze, elk project een eigen kleur | Wit, één blauw accent | Donker, één amber accent |
-| Letters | Outfit en Work Sans | Geist | Manrope |
-| In de hero | Een speelbare mini-MindRush met vijf vragen over mij | Een projectkijker: knoppen wisselen het beeld | Een collage van drie projectbeelden |
-| Past bij | Een bedrijf dat wil zien wat je kan | Een bedrijf dat webapps bouwt | Een lezer die zelf ontwikkelaar is |
-
-### Mijn keuze: richting 1
-
-- **Je ziet wat ik kan, in plaats van het te lezen.** Mijn sterkste project is een spel dat ik mee bouwde
-  met de Canvas API. In de hero speel je een kleine versie ervan. Richting 2 en 3 tonen er alleen een screenshot van.
-- **Elk project een eigen kleur.** In de lijst en op de projectpagina's krijgt elk project zijn kleur. Zo houd je
-  zeven projecten uit elkaar, ook als je snel scrolt.
-- **Het risico, en hoe ik het opving.** Te druk voor een werkgever. Daarom is alleen de ingang speels:
-  het spel en de strook met tools. De projectpagina's zijn rustig, met rechte witte kaarten en veel ruimte
-  (zie vraag 3).
-
-Richting 2 en 3 zijn verzorgd, maar daar kijk je naar mijn werk. In richting 1 probeer je het zelf.
-
----
+Het risico van richting 1 is dat ze te druk wordt voor een werkgever. Daarom is alleen het begin speels: het spel en de strook met tools. De projectpagina's zijn rustig, met witte kaarten en veel ruimte.
 
 ## 3. Welke keuzes maakte ik zelf?
 
-AI (Claude Code) schreef de code. Na elke versie bekeek ik de site en zei ik wat weg of anders moest.
-Wat ik twee keer moest zeggen, kwam als regel in `AGENTS.md`, zodat het niet opnieuw gebeurt.
+De code liet ik schrijven door Claude Code, een AI. Na elke versie bekeek ik de site en zei ik wat weg of anders moest. Als ik iets twee keer moest zeggen, zette ik het als regel in `AGENTS.md`, zodat het niet opnieuw gebeurt.
 
 ### Geen foto in de hero
 
-![Voor en na: de hero](verslag-beelden/vn-hero.jpg)
+De AI zette mijn foto in een rondje boven mijn naam. Dat ziet eruit als een profiel op sociale media, niet als een portfolio. Er stond ook "Ik bepaal hoe de software in elkaar zit", maar dat klopt niet: in een team beslis ik dat niet alleen. De foto ging weg en de zin heb ik herschreven.
 
-**AI:** mijn foto in een rondje boven mijn naam, en in de tekst "Ik bepaal hoe de software in elkaar zit".
-**Ik:** de foto weg uit de hero, de zin herschreven.
-**Waarom:** een foto boven je naam oogt als een profiel op sociale media, niet als een portfolio.
-En "ik bepaal" klopt niet: in een team beslis ik dat niet altijd alleen.
+Zo zag het eruit:
 
-### Over mij: de foto naast de tekst, zonder lijst
+![De hero met mijn foto](verslag-beelden/hero-voor.jpg)
 
-![Voor en na: Over mij](verslag-beelden/vn-over-mij.jpg)
+Zo is het nu:
 
-**AI:** de foto los rechts, met daaronder een lijst van mijn rol in elk project.
-**Ik:** de lijst weg, de foto kleiner en op dezelfde hoogte als de tekst. Daaronder kwam een rij
-met een foto van mij als kind op het tennisveld links, en de tekst over tennis rechts.
-**Waarom:** mijn rol staat al bij elk project. Twee keer hetzelfde maakt de pagina alleen langer.
-Bij Over mij hoort de foto wel: daar gaat het over mij als persoon. Tennis speel ik al sinds ik klein was,
-het is mijn passie. De foto toont dat beter dan een zin.
+![De hero met mijn naam als titel](verslag-beelden/hero-na.jpg)
 
-### Een project: eerst kort, de rest op een eigen pagina
+### Over mij
 
-![Voor en na: een project](verslag-beelden/vn-project.jpg)
+Eerst stond mijn foto los rechts, met daaronder een lijst van mijn rol in elk project. Die lijst heb ik weggehaald, want mijn rol staat al bij elk project. Bij Over mij hoort mijn foto wel, daar gaat het over mij als persoon.
 
-**AI:** eerst stond alle uitleg van een project open in het blok. Daarna kwam het in een popup.
-**Ik:** in de lijst alleen titel, één zin, tech en "Bekijk meer". Elk project heeft een eigen pagina
-in zijn eigen kleur, met een link naar het volgende project.
-**Waarom:** een werkgever scant eerst. In het blok en in de popup stond alles samengeperst in een klein vak.
-Op een eigen pagina is er plaats voor beelden, een schema en een video.
+Ik heb er ook een foto bij gezet van mij als kind op het tennisveld. Ik tennis al sinds ik klein ben, en een foto toont dat beter dan een zin.
 
-### Rustig in plaats van druk
+Zo zag het eruit:
 
-![Voor en na: de stijl](verslag-beelden/vn-stijl.jpg)
+![Over mij met de lijst](verslag-beelden/over-mij-voor.jpg)
 
-**AI:** een schuine gele sticker "Staat online", schuine kaders, een gele markeerstift achter elke titel,
-elk kaartje in een andere pastelkleur en screenshots in een nagemaakt browservenster.
-**Ik:** alles recht, titels zonder markeerstift, kaarten wit, een screenshot in een gewone rand.
-Alleen het spel en de strook met tools op de startpagina staan nog schuin.
-**Waarom:** de site moet er professioneel uitzien. Al die effecten samen ogen als een template,
-en ze trekken de aandacht weg van het werk.
+Zo is het nu:
 
-### Waar AI tekortschoot: verzonnen tekst
+![Over mij met de tennisfoto](verslag-beelden/over-mij-na.jpg)
 
-![Voor en na: tekst bij MindRush](verslag-beelden/vn-tekst.jpg)
+### Een eigen pagina per project
 
-**AI:** toen ik vroeg om meer uitleg per project, schreef de AI verhalen die ik niet gaf: redenen,
-moeilijkheden en lessen die nooit gebeurd zijn. En het schreef wat het programma doet alsof ik het doe:
-"Elke frame controleer ik of de speler iets raakt".
-**Ik:** alles wat niet klopte, is weg. Er staat alleen nog wat ik zelf aangaf of wat je op de beelden ziet.
-"Ik" staat alleen bij wat ik bouwde. Wat het programma doet, heet "de code" of "het spel":
-"Ik schreef de collision detection: de code die bepaalt of de speler een obstakel raakt."
-**Waarom:** een werkgever kan me op een gesprek naar elke zin vragen. Dan moet ik er ook iets over kunnen vertellen.
+Eerst stond alle uitleg van een project open op de startpagina. Daarna zette de AI het in een popup. In allebei stond alles samengeperst in een klein vak.
 
-### Contact: het adres zelf, met een knop
+Nu toont de startpagina per project alleen een titel, een zin, de tools en een knop "Bekijk meer". Elk project heeft een eigen pagina in zijn eigen kleur. Daar is plaats voor foto's, een schema of een video.
 
-![Voor en na: contact](verslag-beelden/vn-contact.jpg)
+Eerst stond alles open in het blok:
 
-**AI:** een heel grote titel "Laat iets weten.", een knop "Mail me", en knoppen voor GitHub en een cv
-die nergens naartoe gingen.
-**Ik:** "Contacteer mij." in een kleinere maat, het volledige e-mailadres en de LinkedIn-link zichtbaar,
-en rechts van het adres de knop "Mail me". GitHub en het cv zijn weg.
-**Waarom:** wie het adres wil kopiëren of overtypen, ziet het meteen. Een knop zonder inhoud is erger
-dan geen knop. De titel was overdreven groot; ik heb hem in een paar stappen bijgesteld tot hij in verhouding was.
+![Project open in het blok](verslag-beelden/project-voor-open.jpg)
 
-### Kleinere keuzes
+Daarna in een popup:
 
-| Wat AI deed | Wat ik besliste | Waarom |
-|---|---|---|
-| Een slogan als titel: "Ik bouw spellen, platformen en een deur die luistert." | Mijn naam is de titel | Klinkt als AI, en je ziet niet wiens site het is |
-| Comic Neue, omdat MindRush voor kinderen is | Outfit en Work Sans | De lezer is een recruiter, geen kind |
-| Illustraties en icoontjes bij elk project | Alleen echte foto's, screenshots, schema's en video, elk met een label | Een tekening bewijst niets |
-| Het spel startte vanzelf | Het start na "Start de quiz" | Beweging die je niet vroeg, leidt af van de tekst |
-| Witte tekst op roze | Op roze staat altijd donkere tekst | Te weinig contrast |
-| Alle CSS in een `<style>`-blok met losse kleurcodes | Aparte CSS, elke waarde is een token in `tokens.css` | Elke nieuwe pagina past zo vanzelf bij de rest |
-| De volledige teksten van de site in `content.md` | `content.md` beschrijft alleen wat er in een sectie komt | Op aanraden van mijn docent: twee kopieën van een tekst lopen na een wijziging uit elkaar |
+![Project in een popup](verslag-beelden/project-voor-popup.jpg)
 
----
+Nu een kort blok op de startpagina:
+
+![Kort projectblok](verslag-beelden/project-na-blok.jpg)
+
+Met een eigen pagina erachter:
+
+![De projectpagina van MindRush](verslag-beelden/project-na-pagina.jpg)
+
+### Een projectpagina begint met de opdracht
+
+Een projectpagina begon met wat het project is. Je wist niet waarom het bestond, en dus ook niet wat ik er goed aan deed. Ernaast stond een kader met één grote zin, "Een quiz en een spel in één". Dat vulde ruimte zonder iets te tonen, en het zag er echt uit als AI.
+
+Nu begint elke pagina met de opdracht: welk vak, welke stage of welke klant. Daarna het idee, en dan wat ik deed. Naast de tekst staat een echte foto, bij MindRush van onze presentatie in de klas. Bij het deurslot staat de demovideo nu meteen bovenaan.
+
+Zo zag het eruit:
+
+![Het idee met een kader](verslag-beelden/verhaal-voor.jpg)
+
+Zo is het nu:
+
+![Van opdracht tot idee, met een foto](verslag-beelden/verhaal-na.jpg)
+
+### Rustiger
+
+De AI zette een schuine gele sticker "Staat online" op de pagina, schuine kaders, een gele markeerstift achter elke titel, elk kaartje in een andere pastelkleur, en screenshots in een nagemaakt browservenster. Alles samen leek op een template en trok de aandacht weg van het werk.
+
+Nu staat alles recht, zijn de kaarten wit en staat een screenshot gewoon in een rand. Alleen het spel en de strook met tools staan nog schuin.
+
+Zo zag het eruit:
+
+![De drukke versie](verslag-beelden/stijl-voor.jpg)
+
+Zo is het nu:
+
+![De rustige versie](verslag-beelden/stijl-na.jpg)
+
+### Geen verzonnen tekst
+
+Toen ik meer uitleg per project vroeg, schreef de AI dingen die ik nooit gezegd had: redenen, moeilijkheden en lessen die niet gebeurd zijn. Het schreef ook wat het programma doet alsof ik het doe, zoals "Elke frame controleer ik of de speler iets raakt".
+
+Ik heb alles geschrapt wat niet klopte. Nu staat er alleen wat ik zelf aangaf of wat je op de beelden ziet. "Ik" staat alleen bij wat ik bouwde. Een werkgever kan me in een gesprek naar elke zin vragen, en dan moet ik er iets over kunnen vertellen.
+
+Wat de AI schreef:
+
+![De verzonnen tekst](verslag-beelden/tekst-voor.jpg)
+
+Wat er nu staat:
+
+![Wat ik deed, zoals het nu staat](verslag-beelden/tekst-na.jpg)
+
+### Contact
+
+Eerst stond er een heel grote titel "Laat iets weten.", een knop "Mail me", en knoppen voor GitHub en een cv die nergens naartoe gingen. Een knop die nergens naartoe gaat, is erger dan geen knop.
+
+Nu staan mijn e-mailadres en LinkedIn er volledig, met een knop om meteen te mailen. Wie het adres wil overtypen, ziet het meteen. De titel heb ik in een paar stappen kleiner gemaakt.
+
+Zo zag het eruit:
+
+![Het oude contactblok](verslag-beelden/contact-voor.jpg)
+
+Zo is het nu:
+
+![Het contactblok van nu](verslag-beelden/contact-na.jpg)
+
+### Kleinere dingen
+
+De AI maakte van de titel een slogan: "Ik bouw spellen, platformen en een deur die luistert." Nu is mijn naam de titel, zodat je meteen ziet wiens site het is.
+
+Het koos het lettertype Comic Neue, omdat MindRush voor kinderen is. Maar wie mijn site leest, is een recruiter. Ik koos Outfit en Work Sans.
+
+Bij elk project stonden getekende icoontjes. Een tekening bewijst niets, dus er staan nu alleen echte foto's, screenshots, schema's en video's, en bij elk beeld staat wat het is.
 
 ## 4. Wat liep er mis, en hoe loste ik het op?
 
 ### Het e-mailadres op een kleine gsm
 
-![Voor en na: contact op 320 px](verslag-beelden/fout-contact-320.jpg)
+Op een gsm van 320 px brak mijn e-mailadres midden in het woord af, en lag er een groene bol over de LinkedIn-link. Nu staat het adres op gsm een maat kleiner, zodat het op één regel past, en de bol is daar weg.
 
-Op 320 px brak het e-mailadres midden in het woord af ("outlook.co" en dan "m" op een nieuwe regel),
-en lag een groene bol over de LinkedIn-link.
-**Oplossing:** op gsm staat het adres een maat kleiner, zodat het op één regel past, en de bol is daar weg.
-De regel in `AGENTS.md` was er al: vormen nooit over tekst. Het ging pas mis toen het contactblok veranderde.
+Het "voor"-beeld heb ik nagemaakt: het is de pagina van nu, met de oplossing even uitgezet.
 
-### Klaar en Nog te doen niet op één lijn
+Met de fout:
 
-![Voor en na: de kolommen bij Digital Workshop](verslag-beelden/fout-workshop-kolommen.jpg)
+![Contact op 320 px, met de fout](verslag-beelden/fout-contact-320-voor.jpg)
 
-Op de pagina van Digital Workshop stonden de twee lijsten verticaal gecentreerd ten opzichte van elkaar.
-De kortere lijst zakte daardoor een stukje. Het zag eruit als een fout.
-**Oplossing:** een variant `.d-split.boven` die beide kolommen bovenaan uitlijnt.
+Opgelost:
 
-### Andere dingen die misliepen
+![Contact op 320 px, opgelost](verslag-beelden/fout-contact-320-na.jpg)
 
-- **MindRush op 320 px.** De tekst liep buiten het projectblok en de uitleg in het spel paste niet.
-  Opgelost met kolommen van `minmax(0, 1fr)` en een kleinere letter in het spel op een heel smalle gsm.
-- **De foto bij Over mij wou niet hoger.** `align-self: start` deed niets, want de foto was hoger dan de tekst
-  ernaast. Opgelost met een negatieve marge bovenaan, als token.
-- **Verzonnen tekst.** Zie vraag 3. Ik heb elke pagina nagelezen en alles geschrapt wat ik niet zelf aangaf.
+### Twee lijsten die niet gelijk stonden
 
-### Hoe ik controleer
+Op de pagina van The Digital Workshop staan twee lijsten naast elkaar: wat klaar is en wat ik nog moet doen. De kortere lijst zakte een stukje naar beneden, en dat zag eruit als een fout. Nu staan ze allebei bovenaan. Ook dit "voor"-beeld is nagemaakt.
 
-Na elke wijziging opent een script elke pagina in Chrome op 1280, 375 en 320 px. Het meldt als een pagina
-breder is dan het scherm, of als er een JavaScript-fout is. Bij de laatste controle: geen fouten op alle negen pagina's.
-Een link naar een pagina die niet bestaat, toont een 404-pagina met twee wegen terug.
+Met de fout:
 
-![De startpagina op 320 px en de 404-pagina](verslag-beelden/controle-320-en-404.jpg)
+![De lijsten niet gelijk](verslag-beelden/fout-kolommen-voor.jpg)
 
-### Test met iemand anders
+Opgelost:
 
-<!-- invullen: deze test moet ik zelf nog doen. Niets hieronder is verzonnen: vul in wat je echt zag. -->
+![De lijsten bovenaan](verslag-beelden/fout-kolommen-na.jpg)
 
-Ik gaf de link aan <!-- invullen: aantal --> personen, op hun eigen gsm. Ik zei niets over de site
-en hielp niet. Ik keek mee en schreef op wat ik zag.
+### Te kleine links bij contact
 
-Wie: <!-- invullen: zonder naam, bv. "een medestudent", "iemand die mensen aanwerft" -->
+Het e-mailadres en de LinkedIn-link waren maar 21 px hoog. Op een gsm tik je er makkelijk naast. Nu zijn ze minstens 44 px hoog.
 
-De taken:
+### Nog een paar dingen
 
-1. "Wie is dit en wat studeert hij?"
-2. "Zoek een project dat hij alleen deed, en zeg wat hij daaraan deed."
-3. "Stuur hem een bericht."
+Op 320 px liep de tekst van MindRush buiten het blok, en de uitleg in het spel paste niet. De kolommen mogen nu smaller worden dan hun inhoud, en op een heel smalle gsm is de letter in het spel kleiner.
 
-| Taak | Wat ik zag bij persoon 1 | Wat ik zag bij persoon 2 | Wat ik daarna aanpaste |
-|---|---|---|---|
-| 1. Wie en wat | <!-- invullen --> | <!-- invullen --> | <!-- invullen --> |
-| 2. Project alleen | <!-- invullen --> | <!-- invullen --> | <!-- invullen --> |
-| 3. Contact | <!-- invullen --> | <!-- invullen --> | <!-- invullen --> |
+De foto bij Over mij wou niet hoger, omdat ze hoger was dan de tekst ernaast. Een negatieve marge bovenaan loste dat op.
 
-<!-- invullen: een voor- en na-screenshot van wat ik na de test aanpaste, in verslag-beelden/ -->
+## AI-tools die ik gebruikte
+
+Claude Code, met het model Claude Opus 5.5. Daarmee liet ik de HTML, CSS en JavaScript schrijven.
+
+Binnen Claude Code gebruikte ik twee skills. Met ui-ux-pro-max zocht ik de stijl, de kleuren en de lettertypes van de drie richtingen. Met ai-slop-filter las ik de teksten van de site en van dit verslag na, om zinnen te schrappen die als AI klonken.

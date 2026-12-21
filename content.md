@@ -1,100 +1,59 @@
-# content.md · Richting 1: Kleurrijk en speels
+# content.md
 
-Dit bestand beschrijft de structuur en wat er in elke sectie komt, niet de teksten zelf.
-De teksten staan in de HTML. Zo kan ik ze aanpassen zonder dat dit bestand niet meer klopt.
+Hier staat welke secties mijn site heeft, in welke volgorde, en wat er in elke sectie komt. De teksten zelf staan alleen in de HTML. Zo klopt dit bestand nog als ik een tekst aanpas.
 
-Volgorde = belangrijkheid voor de bezoeker
+Mijn bezoeker is een werkgever. Die opent de site vanuit een mail of mijn cv en heeft maar een paar minuten. De volgorde van de startpagina volgt wat die werkgever eerst wil weten.
 
-```
-index.html
-├── 1. Hero: wie ik ben + een speelbare mini-versie van MindRush
-├── 2. Strook met tools
-├── 3. Mijn werk: een gekleurd blok per project, met "Bekijk meer" naar een eigen pagina in project/
-├── 4. Over mij
-└── 5. Contact
-```
+## De startpagina
 
-## Waarom deze volgorde
+1. Hero
+2. Strook met tools
+3. Mijn werk
+4. Over mij
+5. Contact
 
-Een werkgever opent mijn site vanuit een mail of een cv, en heeft een paar minuten.
+### 1. Hero
 
-- Hero eerst: wie ik ben en wat ik studeer. Zonder dat weet je niet waarom je verder zou lezen
-- Het spel staat in de hero: je doet meteen iets in plaats van te lezen, en het is een stukje van mijn eigen werk
-- Tools meteen erna: veel werkgevers kijken eerst naar technologie
-- Mijn werk is het grootste deel: daar beslist een werkgever. Eerst kort, details op een eigen pagina
-- Over mij na het werk: wie ik ben, telt pas als je ziet wat ik maak
-- Contact als laatste, maar ook altijd bovenaan in het menu
+Hier zie je in een paar seconden wie ik ben. Mijn naam is de titel, daaronder wat ik studeer en één zin over wat me interesseert.
 
-## 1. Hero
+Naast de tekst staat een mini-versie van MindRush, met vijf vragen over mij. Je speelt ze met de muis, je vinger of het toetsenbord. Zo doe je meteen iets in plaats van te lezen, en je ziet een stukje van mijn eigen werk.
 
-Doel: in een paar seconden weten wie ik ben, en meteen iets kunnen doen
-Inhoud: mijn naam als titel, mijn studie, één korte zin over wat me interesseert
-Interactie: de mini-MindRush met vragen over mij, te spelen met muis, vinger of toetsenbord
-Acties: naar mijn werk (primair), mailen (secundair)
+Er zijn twee knoppen: naar mijn werk (de belangrijkste) en mailen.
 
-## 2. Strook met tools
+### 2. Strook met tools
 
-Doel: in één regel zien waarmee ik werkte
-Inhoud: alleen tools die echt in een project staan, geen percentages
+Veel werkgevers kijken eerst naar technologie. Daarom staat er meteen een rij met de tools waarmee ik werkte. Alleen tools die echt in een project zitten, en geen percentages.
 
-## 3. Mijn werk
+### 3. Mijn werk
 
-Doel: tonen wat ik kan
-Op de startpagina per project: label, titel, één of twee zinnen, tools, één beeld, knop "Bekijk meer"
+Dit is het grootste deel van de site, want hier beslist een werkgever. Elk project staat in een blok in zijn eigen kleur, met een label, de titel, een of twee zinnen, de tools, een beeld en een knop "Bekijk meer".
 
-Een projectpagina heeft altijd dezelfde opbouw:
-- hero in de kleur van het project: titel, korte uitleg, tools, één beeld, feiten (wat, wanneer, team, rol)
-- wat het project is en hoe het werkt
-- wat ik zelf deed
-- beelden verderop, elk met een label: Foto, Screenshot, Schema of Video
-- onderaan een link naar het volgende project, en contact
+### 4. Over mij
 
-Wat op een projectpagina mag:
-- wat ik zelf aanleverde
-- wat je op een screenshot, foto of in een video ziet
-- bij een project in ontwikkeling: wat al klaar is en wat ik nog plan, duidelijk als plan
+Wie ik ben, telt pas als je gezien hebt wat ik maak. Daarom komt Over mij na het werk. Er staat wanneer ik geboren ben, wat ik studeer en welke rol ik meestal neem in een team, met een portretfoto. Daaronder staat wat ik naast school doe, met een foto van mij op het tennisveld.
 
-Wat niet mag: verzonnen redenen, moeilijkheden, lessen of cijfers.
-"Ik" voor wat ik bouwde, "de code" of "het spel" voor wat het programma doet.
+### 5. Contact
 
-### De projecten, in volgorde
+Contact staat onderaan, en ook altijd bovenaan in het menu. Je ziet mijn volledige e-mailadres en mijn LinkedIn, met een knop om meteen te mailen. Geen GitHub en geen cv.
 
-| # | Project | Pagina | Soort | Status |
-|---|---|---|---|---|
-| 1 | MindRush | mindrush.html | groepsproject, webspel | online |
-| 2 | MPI Messaging App | mpi.html | groepsproject voor een klant, webapp | opgeleverd |
-| 3 | Urenapp voor Lynx Automation | urenapp.html | stage, Android-app, alleen | klaar |
-| 4 | Slim deurslot | deurslot.html | groepsproject, IoT | prototype + demovideo |
-| 5 | Een eenvoudiger 123inkt.be | 123inkt.html | groepsproject, UI/UX-ontwerp | klaar |
-| 6 | The Digital Workshop | workshop.html | webapp, alleen | in ontwikkeling |
-| 7 | Een webstack op Kubernetes | kubernetes.html | vak uit Cloud & Cybersecurity | in ontwikkeling |
+## Een projectpagina
 
-Waarom deze volgorde: eerst wat online staat en je kan proberen, dan wat opgeleverd is aan een klant,
-dan wat ik alleen bouwde, dan IoT en ontwerp. Wat nog in ontwikkeling is, sluit af.
+Elk project heeft een eigen pagina, in de kleur van het project. Elke pagina vertelt het project als een verhaal, in dezelfde volgorde.
 
-Per project hoort op de pagina:
-- wat het is en voor wie
-- de context: vak, stage of klant, en wanneer
-- het team, en wat mijn deel was
-- de tools
-- de beelden, uit img/ (naam begint met het project)
+Bovenaan staan de titel, een korte uitleg, de tools, een beeld en de feiten: wat, wanneer, team en rol. Daarna komt eerst de opdracht: welk vak, welke stage of welke klant, en wat er gevraagd werd. Wie de opdracht niet kent, kan niet inschatten wat ik deed. Dan volgt het idee en hoe het werkt, en dan wat ik zelf deed. Is er een demo, dan staat die zo hoog mogelijk.
 
-Bewust niet op de site: namen van klanten of contactpersonen die niet openbaar zijn, lokaalnummers.
+Verderop staan grotere beelden. Bij elk beeld staat wat het is: een foto, screenshot, schema of video. Onderaan staan een link naar het volgende project en contact.
 
-## 4. Over mij
+Op een projectpagina staat alleen wat ik zelf aangaf, of wat je op een beeld ziet. Geen verzonnen redenen, moeilijkheden, lessen of cijfers. "Ik" gebruik ik voor wat ik bouwde. Wat het programma doet, heet "de code" of "het spel". Namen van klanten of contactpersonen die niet openbaar zijn, en lokaalnummers, zet ik niet op de site.
 
-Doel: weten wie ik ben
-Inhoud: wat ik studeer, welke rol ik meestal neem in een team, wat ik naast school doe (met een foto), een portretfoto
+## De projecten
 
-## 5. Contact
+1. MindRush, een webspel dat we als groep maakten. Het staat online, maar om te spelen heb je een account als leerkracht nodig.
+2. MPI Messaging App, een webapp die we als groep opleverden aan een klant.
+3. Urenapp voor Lynx Automation, een Android-app die ik alleen bouwde tijdens mijn stage.
+4. Slim deurslot, een IoT-project in groep, met een demovideo.
+5. Een eenvoudiger 123inkt.be, een UI/UX-ontwerp in groep.
+6. The Digital Workshop, een webapp die ik alleen bouw. Nog in ontwikkeling.
+7. Een webstack op Kubernetes, voor een vak uit Cloud & Cybersecurity dat ik uit interesse volgde. Afgerond.
 
-Doel: makkelijk contact opnemen
-Inhoud: per kanaal het volledige adres, met een knop om meteen te mailen. E-mail en LinkedIn, geen GitHub en geen cv
-
-## Ontbreekt nog
-
-- MindRush: achternamen van de teamleden (nodig?)
-- MPI: wie er in het team zat
-- Over mij: in welk jaar ik zit, bij welke club ik tennis
-- Kubernetes: screenshots zodra de stack draait
-- Digital Workshop: nieuwe screenshots naarmate de app groeit
+Eerst komt wat online staat, dan wat opgeleverd is aan een klant, dan wat ik alleen bouwde, dan IoT en ontwerp. Daarna wat nog in ontwikkeling is, en als laatste het vak buiten mijn richting.
