@@ -36,7 +36,7 @@
         <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
         <span class="context in in-0">Groepsproject, IoT Essentials</span>
         <h1 id="titel" class="in in-1">Slim deurslot</h1>
-        <p class="d-lead in in-2">Een deur die merkt dat je eraan komt en vraagt om een codewoord dat je inspreekt.</p>
+        <p class="d-lead in in-2">Voor IoT Essentials bouwden we een slim deurslot dat personen detecteert en om een ingesproken codewoord vraagt.</p>
         <ul class="tech in in-2" aria-label="Gebruikt"><li>Python</li><li>Raspberry Pi 5</li><li>Pi Pico</li><li>MQTT</li><li>InfluxDB</li><li>Google Speech API</li></ul>
         <div class="acties in in-3"><a class="knop zon" href="#demo">Bekijk de demo</a></div>
       </div>
@@ -65,25 +65,25 @@
     <section class="d-sectie" aria-labelledby="vraag-titel">
       <div class="d-tekst">
         <div class="d-kop"><h2 id="vraag-titel">De opdracht</h2></div>
-        <p>Voor het vak IoT Essentials bouwden we met maximaal vier studenten een IoT-systeem dat gegevens meet, doorstuurt en analyseert, en op basis daarvan een actie uitvoert. We mochten zelf kiezen waarvoor we het systeem gebruikten, zolang alle verplichte onderdelen erin zaten.</p>
-        <p>Zo werkten we onder meer met een Raspberry Pi en Pico, verschillende sensoren, MQTT, AI, een motor en twee dashboards: één lokaal en één online.</p>
-        <p>Binnen het team was ik verantwoordelijk voor de software.</p>
+        <p>De opdracht voor IoT Essentials bestond uit de ontwikkeling van een IoT-systeem met maximaal vier studenten. Het systeem moest gegevens meten, doorsturen en analyseren en op basis daarvan een actie uitvoeren. We mochten de toepassing zelf kiezen, mits alle verplichte onderdelen aanwezig waren.</p>
+        <p>We gebruikten onder meer een Raspberry Pi en Pico, verschillende sensoren, MQTT, AI en een motor. Daarnaast maakten we twee dashboards: één lokaal en één online.</p>
+        <p>Ik was binnen het team verantwoordelijk voor de software.</p>
       </div>
     </section>
 
     <section class="d-sectie" aria-labelledby="idee-titel">
       <div class="d-tekst">
         <div class="d-kop"><h2 id="idee-titel">Ons idee: een slim deurslot</h2></div>
-        <p>We kozen voor een deur die merkt dat er iemand aankomt. Is het licht, dan vraagt ze om een codewoord dat je inspreekt. Is het donker, dan gaat het alarm altijd af.</p>
+        <p>We werkten een deurslot uit dat reageert wanneer iemand nadert. Als het licht is, vraagt het systeem om een ingesproken codewoord. In het donker gaat het alarm altijd af.</p>
       </div>
     </section>
 
     <section class="d-sectie" aria-labelledby="deur-titel">
       <div class="d-kop"><h2 id="deur-titel">Wat er gebeurt aan de deur</h2></div>
       <ol class="kaarten">
-          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Iemand nadert</h3><p>Een ultrasone sensor merkt wanneer iemand de deur nadert. Met een potentiometer stel je de afstand in.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Licht: zeg het codewoord</h3><p>Een scherm en een speaker vragen om het codewoord. Juist: een servomotor opent de deur. Fout: een lamp knippert en een alarm gaat af.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Donker: alarm</h3><p>Is het donker, dan gaat het alarm altijd af. Een resetknop zet het weer uit.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Iemand nadert</h3><p>Een ultrasone sensor detecteert wanneer iemand de deur nadert. De afstand is instelbaar met een potentiometer.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Licht: zeg het codewoord</h3><p>Een scherm en een speaker vragen om het codewoord. Bij het juiste codewoord opent een servomotor de deur. Bij een fout codewoord knippert een lamp en gaat een alarm af.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Donker: alarm</h3><p>In het donker gaat het alarm altijd af. Het alarm kan met een resetknop worden uitgeschakeld.</p></li>
       </ol>
       <figure class="figuur schema">
         <div class="scherm midden"><div class="inhoud"><svg class="v" viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schema van het slimme deurslot. Iemand nadert. Is het donker, dan gaat het alarm af. Is het licht, dan vragen het scherm en de speaker om een codewoord. Juist codewoord: de servo opent de deur. Fout: het alarm gaat af. Een resetknop op de Pico zet het alarm uit via MQTT.">
@@ -118,25 +118,25 @@
   <rect class="v-node v-soft-node" x="24" y="348" width="172" height="56" rx="8"/>
   <text class="v-t" x="110" y="372" text-anchor="middle">Potentiometer</text><text class="v-s" x="110" y="391" text-anchor="middle">stelt de afstand in</text>
 </svg></div></div>
-        <figcaption><span class="label">Schema</span>Geen screenshot: zo loopt de logica van het deurslot.</figcaption>
+        <figcaption><span class="label">Schema</span>De werking van de logica achter het deurslot.</figcaption>
       </figure>
     </section>
 
     <section class="d-sectie" aria-labelledby="eisen-titel">
-      <div class="d-kop"><h2 id="eisen-titel">Alle eisen erin</h2><p>Zo vulden we elke eis van de opdracht in.</p></div>
+      <div class="d-kop"><h2 id="eisen-titel">De eisen van de opdracht</h2><p>Zo voldeden we aan de eisen van de opdracht.</p></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Meten</h3><p>Een ultrasone sensor merkt wie er nadert. Een lichtsensor via I2C meet of het licht of donker is. Met een potentiometer via SPI stel je de afstand in.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Twee platformen</h3><p>Een Raspberry Pi 5 stuurt alles aan. Op een Raspberry Pi Pico zit de resetknop voor het alarm.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Doorsturen en tonen</h3><p>De Pico praat via MQTT met de Pi. Het OLED-scherm boven de deur is het lokale dashboard, online gaat de data via HTTPS naar InfluxDB.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Analyseren en handelen</h3><p>De Google Speech API herkent het ingesproken codewoord. Een servomotor opent de deur, een RGB-led en een alarm reageren op een fout.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Meten</h3><p>Een ultrasone sensor detecteert wanneer iemand nadert. Een lichtsensor via I2C meet of het licht of donker is. De afstand is instelbaar met een potentiometer via SPI.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Twee platformen</h3><p>De Raspberry Pi 5 stuurt het systeem aan. De resetknop voor het alarm is aangesloten op een Raspberry Pi Pico.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Doorsturen en tonen</h3><p>De Pico communiceert via MQTT met de Pi. Het OLED-scherm boven de deur is het lokale dashboard. Online gaat de data via HTTPS naar InfluxDB.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Analyseren en handelen</h3><p>De Google Speech API herkent het ingesproken codewoord. Een servomotor opent de deur. Bij een fout reageren een RGB-led en een alarm.</p></li>
       </ol>
     </section>
 
     <section class="d-sectie" aria-labelledby="deed-titel">
       <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>Drie delen, alle drie in Python.</p></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De code</h3><p>De code die de sensoren uitleest en het scherm, de speaker, de servo en de led aanstuurt.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De logica</h3><p>Ik schreef de logica die beslist wat er gebeurt: licht of donker, codewoord juist of fout, en dan de deur open of het alarm aan.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De code</h3><p>Ik schreef de code die de sensoren uitleest en het scherm, de speaker, de servo en de led aanstuurt.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De logica</h3><p>Ik schreef de logica die bepaalt wat er gebeurt op basis van het licht en het codewoord: de deur gaat open of het alarm gaat af.</p></li>
         <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>De integratie</h3><p>Ik bracht alle onderdelen samen tot één systeem: de sensoren, de Google Speech API, de resetknop op de Pico via MQTT, en de data via HTTPS naar InfluxDB.</p></li>
       </ol>
     </section>
@@ -153,19 +153,19 @@
     </section>
 
     <section class="d-sectie" aria-labelledby="team-titel">
-      <div class="d-kop"><h2 id="team-titel">Het team</h2><p>Met vier, ieder met een eigen deel.</p></div>
+      <div class="d-kop"><h2 id="team-titel">Het team</h2><p>We werkten met vier, ieder met een eigen taak.</p></div>
       <ul class="team-lijst">
         <li><span class="avatar" aria-hidden="true">SM</span><div><b>Sakarie Mohamed</b><span>Teamleider</span></div></li>
         <li><span class="avatar" aria-hidden="true">TW</span><div><b>Toby Willems</b><span>Hardware</span></div></li>
         <li><span class="avatar" aria-hidden="true">QQ</span><div><b>Quinten Quick</b><span>Documentatie</span></div></li>
-        <li class="ik"><span class="avatar" aria-hidden="true">AD</span><div><b>Axel Daems, ik</b><span>Software</span></div></li>
+        <li class="ik"><span class="avatar" aria-hidden="true">AD</span><div><b>Axel Daems</b><span>Software</span></div></li>
       </ul>
     </section>
 
     <section class="d-sectie" aria-labelledby="resultaat-titel">
       <div class="d-tekst">
         <div class="d-kop"><h2 id="resultaat-titel">Het resultaat</h2></div>
-        <p>Een werkend prototype in een doos: een deur met een OLED-scherm erboven en een ultrasone sensor eronder. In de video hierboven zie je het werken.</p>
+        <p>Het resultaat is een werkend prototype in een doos, met een deur, een OLED-scherm erboven en een ultrasone sensor eronder. De video hierboven toont het prototype in werking.</p>
       </div>
     </section>
 
@@ -181,7 +181,7 @@
     <div class="contact">
       <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
       <h2 id="contact-titel">Contacteer mij.</h2>
-      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <p>Mail me of stuur een bericht via LinkedIn.</p>
       <ul class="kanalen">
         <li>
           <span class="kanaal">E-mail</span>

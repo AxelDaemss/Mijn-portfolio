@@ -11,7 +11,7 @@ document.documentElement.classList.remove('geen-js');
       melding.className = 'beeld-fout';
       img.after(melding);
     }
-    melding.textContent = 'Dit beeld laadt niet. Wat erop staat: ' + img.alt;
+    melding.textContent = 'Deze afbeelding kon niet worden geladen. Beschrijving: ' + img.alt;
     melding.hidden = false;
     img.hidden = true;
   }
@@ -41,7 +41,7 @@ document.documentElement.classList.remove('geen-js');
 
   // Kan de browser het canvas niet tekenen, dan verwijst het blok naar het echte spel
   if (!ctx){
-    ovTekst.textContent = 'Je browser kan dit spel niet tekenen. Het echte spel staat online.';
+    ovTekst.textContent = 'Je browser kan dit spel niet weergeven. Het volledige spel staat online.';
     ovKnoppen.innerHTML = '<a class="knop zon" href="https://mind-rush.vercel.app" target="_blank" rel="noopener">Speel het echte spel</a>';
     return;
   }
@@ -49,7 +49,7 @@ document.documentElement.classList.remove('geen-js');
   const VRAGEN = [
     {q:'Waar studeer ik?', a:['Thomas More Geel','KU Leuven','Howest'], c:0},
     {q:'Waarmee tekende ik MindRush?', a:['Excel','Canvas API','Paint'], c:1},
-    {q:'Met hoeveel bouwden we MindRush?', a:['Alleen','Met twee','Met vier'], c:2},
+    {q:'Met hoeveel mensen bouwden we MindRush?', a:['Alleen','Met twee','Met vier'], c:2},
     {q:'Welke stack gebruikt MPI?', a:['TALL','MERN','LAMP'], c:0},
     {q:'Wat opent mijn slimme deur?', a:['Een sleutel','Je stem','Een app'], c:1},
   ];
@@ -94,7 +94,7 @@ document.documentElement.classList.remove('geen-js');
     if (ok){ levens = Math.min(levens + 1, 9); juist++; } else levens--;
     feedback = {i, ok, t:1.1};
     staat = 'feedback';
-    zeg(ok ? 'Juist! Je krijgt een leven erbij.' : 'Fout. Het juiste antwoord was ' + v.a[v.c] + '.');
+    zeg(ok ? 'Juist! Je krijgt er een leven bij.' : 'Fout. Het juiste antwoord was ' + v.a[v.c] + '.');
   }
 
   function volgende(){
@@ -110,7 +110,7 @@ document.documentElement.classList.remove('geen-js');
     staat = 'einde';
     const gewonnen = levens > 0;
     ovTitel.textContent = gewonnen ? `${juist} van de ${VRAGEN.length} juist` : 'Geen levens meer';
-    ovTekst.textContent = gewonnen ? `Je eindigt met ${levens} levens. Het echte MindRush heeft een beheermodule voor leerkrachten en vragen uit Firebase.` : 'De blokjes waren sneller. Probeer opnieuw, of speel het echte spel.';
+    ovTekst.textContent = gewonnen ? `Je eindigt met ${levens} levens. Het echte MindRush heeft een beheermodule voor leerkrachten en vragen uit Firebase.` : 'De blokjes waren sneller. Probeer opnieuw of speel het volledige spel.';
     ovKnoppen.innerHTML = '<button class="knop zon" type="button" id="opnieuw">Speel opnieuw</button><a class="knop licht" href="https://mind-rush.vercel.app" target="_blank" rel="noopener">Speel het echte spel</a>';
     document.getElementById('opnieuw').addEventListener('click', start);
     overlay.hidden = false; zeg(ovTitel.textContent + '. ' + ovTekst.textContent);

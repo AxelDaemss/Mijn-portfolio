@@ -36,7 +36,7 @@
         <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
         <span class="context in in-0">Groepsproject, eerste jaar</span>
         <h1 id="titel" class="in in-1">MindRush</h1>
-        <p class="d-lead in in-2">Een quiz die je speelt als een spel, voor leerlingen uit de tweede graad. Het idee kwam van mij. Met een team van vier werkten we het uit, en ik nam vooral de frontend en de technische werking van het spel.</p>
+        <p class="d-lead in in-2">MindRush is een educatief webspel voor leerlingen uit de tweede graad. Ik stelde het concept voor en werkte het samen met drie medestudenten uit. Binnen het team concentreerde ik mij op de frontend en de technische werking van het spel.</p>
         <ul class="tech in in-2" aria-label="Gebruikt"><li>JavaScript</li><li>Canvas API</li><li>Firebase</li><li>Vercel</li><li>Scrum</li></ul>
         <div class="acties in in-3"><a class="knop zon" href="../index.html#spel">Speel de mini-versie</a></div>
       </div>
@@ -59,9 +59,9 @@
       <div class="d-split">
         <div class="d-tekst">
           <div class="d-kop"><h2 id="vraag-titel">Van opdracht tot idee</h2></div>
-          <p>Voor het vak Skills Integration Lab kregen we in het tweede semester van ons eerste jaar een open opdracht: bedenk iets waarmee leerlingen uit het middelbaar hun leerstof effectiever verwerken.</p>
-          <p>Mijn voorstel was MindRush: een quiz die je niet invult, maar speelt. Het juiste antwoord kennen is niet genoeg, je moet het ook halen. Ik kon mijn groep overtuigen, en met vier werkten we het idee uit tot een werkend spel.</p>
-          <p>De leerkracht maakt de vragen. De leerlingen spelen ze.</p>
+          <p>Voor Skills Integration Lab kregen we in het tweede semester van het eerste jaar een open opdracht. We moesten een oplossing bedenken die leerlingen uit het middelbaar helpt om leerstof effectiever te verwerken.</p>
+          <p>Ik stelde MindRush voor: een quiz waarbij leerlingen het juiste antwoord niet alleen moeten kennen, maar er ook naartoe moeten bewegen. Nadat ik mijn team had overtuigd, werkten we het idee met vier uit tot een werkend spel.</p>
+          <p>De leerkracht maakt de vragen en de leerlingen spelen de quiz.</p>
         </div>
         <figure class="figuur">
           <div class="foto"><img src="../img/mindrush-presentatie.jpg" alt="Het team staat voor een projectiescherm in een klaslokaal en stelt MindRush voor. Op het scherm het inlogscherm van MindRush met het logo, een veld voor e-mailadres en wachtwoord, en de knoppen Inloggen, Registreren en Inloggen met Google. Een van ons wijst naar het scherm, vooraan zit een docent achter een laptop." width="1600" height="724" loading="lazy"></div>
@@ -73,20 +73,20 @@
     <section class="d-sectie" aria-labelledby="spel-titel">
       <div class="d-kop"><h2 id="spel-titel">Hoe het spel werkt</h2><p>Van de eerste vraag tot het einde van het spel.</p></div>
       <ol class="kaarten">
-          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De leerkracht zet het klaar</h3><p>Die kiest de vragen, de tijd per vraag en het aantal levens waarmee je start, en opent een sessie voor de klas.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Er verschijnt een vraag</h3><p>Bovenaan staat de vraag, met links je levens en rechts je score. In het speelveld liggen de mogelijke antwoorden als vakken.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Haal het juiste antwoord</h3><p>Met de muis stuur je je speler naar het juiste vak en ontwijk je de obstakels. Juist geeft een leven terug. Een fout antwoord of een botsing kost er een.</p></li>
-          <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Tot het einde</h3><p>Zo gaat het verder, vraag na vraag, tot alle vragen beantwoord zijn of tot je levens op zijn.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De leerkracht zet het klaar</h3><p>De leerkracht kiest de vragen, de tijd per vraag en het aantal levens waarmee de leerlingen starten. Daarna opent de leerkracht een sessie voor de klas.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Er verschijnt een vraag</h3><p>De vraag staat bovenaan, met links de levens en rechts de score van de speler. De mogelijke antwoorden verschijnen als vakken in het speelveld.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Haal het juiste antwoord</h3><p>De speler beweegt met de muis naar het juiste antwoord en ontwijkt de obstakels. Een juist antwoord levert een leven op. Een fout antwoord of een botsing kost een leven.</p></li>
+          <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Tot het einde</h3><p>Het spel eindigt wanneer alle vragen zijn beantwoord of de levens van de speler op zijn.</p></li>
       </ol>
     </section>
 
     <section class="d-sectie" aria-labelledby="deed-titel">
-      <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>In een team van vier werkte ik vooral aan de frontend en de technische werking van het spel.</p></div>
+      <div class="d-kop"><h2 id="deed-titel">Wat ik deed</h2><p>Binnen het team van vier werkte ik hoofdzakelijk aan de frontend en de technische werking van MindRush.</p></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Het speelveld</h3><p>Ik tekende het hele spel met de Canvas API. Een game loop tekent het speelveld vele keren per seconde opnieuw, zodat je speler en de obstakels vloeiend bewegen.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Raken of ontwijken</h3><p>Ik schreef de collision detection: de code die bij elke stap nagaat of je speler een obstakel of een antwoordvak raakt. Daarop beslist het spel of je een leven wint of verliest.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Vragen bewaren</h3><p>Een leerkracht kan een reeks vragen opslaan als JSON-bestand en later opnieuw inladen. Zo hoef je dezelfde vragen geen twee keer te maken. Die import en export bouwde ik.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Accounts en opslag, met Matteo</h3><p>Samen met Matteo koppelde ik de app aan Firebase. Leerkrachten loggen in met een account, en de gegevens staan in een online database.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Het speelveld</h3><p>Ik tekende het volledige spel met de Canvas API. Een game loop tekent het speelveld meerdere keren per seconde opnieuw. Daardoor bewegen de speler en de obstakels vloeiend.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Raken of ontwijken</h3><p>Ik schreef de collision detection: de code die bij elke stap controleert of je speler een obstakel of een antwoordvak raakt. Op basis daarvan bepaalt het spel of je een leven wint of verliest.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Vragen bewaren</h3><p>Ik bouwde de import en export waarmee een leerkracht een reeks vragen als JSON-bestand kan opslaan en later opnieuw kan inladen. Zo hoeft de leerkracht dezelfde vragen niet opnieuw te maken.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">4</span><h3>Accounts en opslag, met Matteo</h3><p>Samen met Matteo koppelde ik de app aan Firebase. Leerkrachten loggen in met een account en de gegevens staan in een online database.</p></li>
       </ol>
     </section>
 
@@ -94,15 +94,15 @@
       <div class="d-split omgekeerd">
         <div class="d-tekst">
           <div class="d-kop"><h2 id="leerkracht-titel">Voor de leerkracht</h2></div>
-          <p>Achter het spel zit een beheermodule. In de instellingen zet een leerkracht het spel klaar voor de klas, zonder iets te programmeren.</p>
+          <p>Via de beheermodule kan een leerkracht het spel voor de klas instellen zonder te programmeren.</p>
           <ul class="rol">
-            <li>Het aantal levens kiezen waarmee iedereen start</li>
-            <li>Vragen toevoegen, aanpassen en verwijderen, met twee tot vier antwoorden en het juiste aangevinkt</li>
+            <li>Het aantal levens instellen waarmee iedereen start</li>
+            <li>Vragen toevoegen, aanpassen en verwijderen, met twee tot vier antwoorden en aanduiding van het juiste antwoord</li>
             <li>Per vraag de tijd in seconden instellen</li>
             <li>De vragen exporteren als JSON en later weer importeren</li>
             <li>Een sessie voor de leerlingen aanmaken</li>
           </ul>
-          <p>Wie het echte spel wil proberen, maakt eerst een account als leerkracht aan en voegt vragen toe. Daarna kan je een sessie starten en spelen.</p>
+          <p>Om het volledige spel te proberen, maakt een leerkracht eerst een account aan en voegt vragen toe. Daarna kan de leerkracht een sessie starten en spelen.</p>
           <div class="acties"><a class="knop wit" href="https://mind-rush.vercel.app" target="_blank" rel="noopener">Open MindRush</a></div>
         </div>
         <figure class="figuur staand">
@@ -120,8 +120,8 @@
         </figure>
         <div class="d-tekst">
           <div class="d-kop"><h2 id="team-titel">Het team</h2></div>
-          <p>We bouwden MindRush met vier, voor Skills Integration Lab: Matteo, Eufranio, Quinten en ik.</p>
-          <p>We werkten met Scrum, met standups en een retrospective.</p>
+          <p>Voor Skills Integration Lab bouwde ik MindRush samen met Matteo, Eufranio en Quinten.</p>
+          <p>We gebruikten Scrum, met standups en een retrospective.</p>
         </div>
       </div>
     </section>
@@ -129,7 +129,7 @@
     <a class="volgende mint" href="mpi.html">
       <span class="context">Volgend project</span>
       <strong>MPI Messaging App</strong>
-      <span class="zin">Een webapp voor de werkzoekers van MPI Oosterlo. Ik bouwde het deel dat bepaalt welke vacatures je ziet.</span>
+      <span class="zin">Een webapp voor werkzoekenden van MPI Oosterlo. Een van de belangrijkste functies die ik maakte, bepaalt welke vacatures ze zien.</span>
       <span class="knop wit" aria-hidden="true">Bekijk MPI</span>
     </a>
   </div>
@@ -138,7 +138,7 @@
     <div class="contact">
       <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
       <h2 id="contact-titel">Contacteer mij.</h2>
-      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <p>Mail me of stuur een bericht via LinkedIn.</p>
       <ul class="kanalen">
         <li>
           <span class="kanaal">E-mail</span>

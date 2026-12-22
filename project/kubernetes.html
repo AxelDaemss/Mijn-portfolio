@@ -36,7 +36,7 @@
         <p class="kruimel in in-0"><a href="../index.html#werk">Alle projecten</a></p>
         <span class="context in in-0">Linux Webservices</span>
         <h1 id="titel" class="in in-1">Een webstack op Kubernetes</h1>
-        <p class="d-lead in in-2">Ik bouwde een eigen Kubernetes-cluster en zette er een webstack op van drie containers: een frontend, een API en een database. De stack was van buitenaf bereikbaar via de Gateway API.</p>
+        <p class="d-lead in in-2">Voor Linux Webservices bouwde ik een Kubernetes-cluster met een webstack van drie containers: een frontend, een API en een database. De stack was extern bereikbaar via de Gateway API.</p>
         <ul class="tech in in-2"><li>Docker</li><li>Kubernetes</li><li>FastAPI</li><li>PostgreSQL</li><li>Gateway API</li></ul>
       </div>
       <figure class="d-beeld in in-3">
@@ -64,7 +64,7 @@
   <rect class="v-node" x="370" y="328" width="180" height="52" rx="8"/>
   <text class="v-t" x="460" y="350" text-anchor="middle">Database</text><text class="v-s" x="460" y="369" text-anchor="middle">PostgreSQL</text>
 </svg></div></div>
-        <figcaption><span class="label">Schema</span>Geen screenshot: zo hangt de stack samen.</figcaption>
+        <figcaption><span class="label">Schema</span>De samenhang van de stack.</figcaption>
       </figure>
       <dl class="feiten in in-3">
         <div><dt>Wat</dt><dd>Drie containers op een eigen cluster</dd></div>
@@ -80,26 +80,26 @@
     <section class="d-sectie" aria-labelledby="waarom-titel">
       <div class="d-tekst">
         <div class="d-kop"><h2 id="waarom-titel">Buiten mijn richting</h2></div>
-        <p>In Digital Innovation volg ik de richting App &amp; AI, met alle vakken die daarbij horen.</p>
-        <p>Infrastructuur interesseert me ook sterk: hoe je een applicatie laat opschalen en hoe je ze beveiligt. Daarom volg ik er puur uit interesse een vak bij uit de richting Cloud &amp; Cybersecurity: Linux Webservices.</p>
-        <p>Voor dit vak kreeg ik een project: een webstack van drie containers bouwen, een frontend, een API en een database. Eerst draaiden ze samen in Docker, daarna op een Kubernetes-cluster dat ik zelf opzette.</p>
+        <p>Ik volg de richting App &amp; AI binnen Digital Innovation, met de vakken die daarbij horen.</p>
+        <p>Naast mijn eigen richting interesseert ook infrastructuur mij, met name het opschalen en beveiligen van applicaties. Daarom volg ik uit persoonlijke interesse Linux Webservices als extra vak uit de richting Cloud &amp; Cybersecurity.</p>
+        <p>Voor dit vak bouwde ik een webstack met een frontend, een API en een database. De drie containers draaiden eerst samen in Docker en vervolgens op een Kubernetes-cluster dat ik zelf opzette.</p>
       </div>
     </section>
 
     <section class="d-sectie" aria-labelledby="stack-titel">
       <div class="d-kop"><h2 id="stack-titel">De drie containers</h2></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Frontend</h3><p>Een webserver die een webpagina in JavaScript toont. Verandert de layout, dan toont de container de nieuwe versie: vanzelf, of na een nieuwe build van de image.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>API</h3><p>Een service in FastAPI met twee endpoints: een die mijn naam uit de database haalt, en een die het ID van de container teruggeeft. Zo zie je welke container je vraag beantwoordde.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Database</h3><p>PostgreSQL bewaart de naam. Verandert hij in de database, dan staat de nieuwe naam op de webpagina na een refresh.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Frontend</h3><p>Een webserver toont een webpagina in JavaScript. Als de lay-out verandert, toont de container de nieuwe versie automatisch of na een nieuwe build van de image.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>API</h3><p>Een service in FastAPI met twee endpoints: het ene haalt mijn naam uit de database en het andere geeft het ID van de container terug. Zo is zichtbaar welke container het verzoek heeft beantwoord.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Database</h3><p>PostgreSQL bewaart de naam. Als de naam in de database verandert, verschijnt de nieuwe naam op de webpagina na het vernieuwen.</p></li>
       </ol>
     </section>
 
     <section class="d-sectie" aria-labelledby="stappen-titel">
       <div class="d-kop"><h2 id="stappen-titel">In twee stappen</h2></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De stack in Docker</h3><p>Eerst draaiden de drie containers samen in Docker.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De stack op Kubernetes</h3><p>Daarna draaide dezelfde stack op een cluster met kind, met een worker-node. Van buitenaf kwam je binnen via de Gateway API.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>De stack in Docker</h3><p>De drie containers draaiden eerst samen in Docker.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>De stack op Kubernetes</h3><p>Daarna draaide dezelfde stack op een cluster met kind en een worker-node. De Gateway API maakte de stack van buitenaf bereikbaar.</p></li>
       </ol>
     </section>
 
@@ -113,16 +113,16 @@
     <section class="d-sectie" aria-labelledby="keuze-titel">
       <div class="d-kop"><h2 id="keuze-titel">De tools</h2></div>
       <ul class="kaarten">
-        <li class="kaart"><h3>FastAPI</h3><p>Een framework voor API's in Python. Python gebruikte ik ook voor het deurslot.</p></li>
-        <li class="kaart"><h3>PostgreSQL</h3><p>De database, in een eigen container.</p></li>
+        <li class="kaart"><h3>FastAPI</h3><p>FastAPI is een framework voor API's in Python. Die taal gebruikte ik ook voor het deurslot.</p></li>
+        <li class="kaart"><h3>PostgreSQL</h3><p>De database draait in een eigen container.</p></li>
       </ul>
     </section>
 
     <section class="d-sectie" aria-labelledby="plan-titel">
       <div class="d-kop"><h2 id="plan-titel">Hoe ik het bouwde</h2></div>
       <ol class="kaarten">
-        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Drie images</h3><p>Ik schreef een Dockerfile voor de frontend en de API, en gebruikte de officiële image voor PostgreSQL. Met Docker Compose startten ze samen op.</p></li>
-        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Het cluster</h3><p>Een cluster met kind, met een worker-node. Per container maakte ik een Deployment en een Service, en de naam en het wachtwoord van de database zette ik in een Secret.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">1</span><h3>Drie images</h3><p>Ik schreef een Dockerfile voor de frontend en de API en gebruikte de officiële PostgreSQL-image. Met Docker Compose startten de containers samen op.</p></li>
+        <li class="kaart"><span class="nr" aria-hidden="true">2</span><h3>Het cluster</h3><p>Ik maakte met kind een cluster met een worker-node. Voor elke container maakte ik een Deployment en een Service. De naam en het wachtwoord van de database zette ik in een Secret.</p></li>
         <li class="kaart"><span class="nr" aria-hidden="true">3</span><h3>Van buitenaf bereikbaar</h3><p>Een Gateway en een HTTPRoute volgens de Gateway API stuurden het verkeer naar de frontend en de API.</p></li>
       </ol>
     </section>
@@ -139,7 +139,7 @@
     <div class="contact">
       <span class="bol a" aria-hidden="true"></span><span class="bol b" aria-hidden="true"></span><span class="bol c" aria-hidden="true"></span>
       <h2 id="contact-titel">Contacteer mij.</h2>
-      <p>Mail me, of stuur een bericht op LinkedIn.</p>
+      <p>Mail me of stuur een bericht via LinkedIn.</p>
       <ul class="kanalen">
         <li>
           <span class="kanaal">E-mail</span>
