@@ -5,9 +5,9 @@ UI/UX, individuele opdracht. Ik bouwde de site met HTML, CSS en JavaScript.
 
 ## 1. Voor wie is de site, en wat moet die bezoeker kunnen doen?
 
-Ik maak deze site voor werkgevers, recruiters en stagebegeleiders in webontwikkeling. Met de site wil ik een stage of een job vinden. Zij krijgen de link via een mail of mijn cv en hebben maar enkele minuten om de site te bekijken.
+Ik ontwikkel deze portfolio voor werkgevers, recruiters en stagebegeleiders in de webontwikkeling. Het ondersteunt mijn zoektocht naar een stage of een job en kan worden gedeeld via e-mail of mijn cv.
 
-In die tijd moeten ze drie dingen kunnen: zien wie ik ben en wat ik studeer, een project openen en mijn persoonlijke bijdrage onderscheiden van die van de rest van het team, en zonder zoeken contact opnemen.
+Bezoekers moeten kunnen ontdekken wie ik ben en wat ik studeer, mijn projecten bekijken en mijn persoonlijke bijdrage onderscheiden van die van mijn teamleden. Daarnaast moet het eenvoudig zijn om contact met mij op te nemen.
 
 Daarom staat mijn naam als titel op de site, toon ik alleen echte projecten met echte beelden en zijn de contactgegevens onderaan elke pagina en in het menu te vinden.
 
@@ -27,22 +27,22 @@ Mijn eerste ronde leverde niet het gewenste resultaat op. Ik liet vier ideeën u
 
 Ik begon opnieuw, dit keer met de inhoud: mijn projecten, mijn bijdrage aan elk project en mijn eigen screenshots. Die informatie schreef ik in `content.md`. Daarin staat welke secties de site heeft, in welke volgorde en waarom. Mijn werk komt bijvoorbeeld voor Over mij, omdat een werkgever eerst wil zien wat ik kan en daarna wie ik ben.
 
-Met die inhoud zocht ik drie richtingen met de skill ui-ux-pro-max. Ze hebben dezelfde inhoud en indeling en verschillen alleen in stijl. Daardoor kan ik ze eerlijk vergelijken.
+Met die inhoud zocht ik drie richtingen met de skill ui-ux-pro-max. Ze vertrekken vanuit dezelfde inhoud en hoofdlijnen, maar verschillen in stijl en interactie. Daardoor kan ik hun aanpak met elkaar vergelijken.
 
 - Richting 1 is kleurrijk en speels. Elk project heeft een eigen felle kleur, en in de hero speel je een mini-versie van MindRush.
 - Richting 2 is strak en wit, met één blauwe kleur. In de hero klik je met knoppen door screenshots van mijn projecten.
 - Richting 3 is donker, met één amberkleur. In de hero staat een collage van drie projectbeelden.
 
-| Richting 1: kleurrijk en speels | Richting 2: strak en modern | Richting 3: donker |
-|---|---|---|
+| Richting 1: kleurrijk en speels                                 | Richting 2: strak en modern                                     | Richting 3: donker                                              |
+| --------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------- |
 | ![Richting 1 op desktop](verslag-beelden/richting1-desktop.jpg) | ![Richting 2 op desktop](verslag-beelden/richting2-desktop.jpg) | ![Richting 3 op desktop](verslag-beelden/richting3-desktop.jpg) |
-| ![Richting 1 op gsm](verslag-beelden/richting1-gsm.jpg) | ![Richting 2 op gsm](verslag-beelden/richting2-gsm.jpg) | ![Richting 3 op gsm](verslag-beelden/richting3-gsm.jpg) |
+| ![Richting 1 op gsm](verslag-beelden/richting1-gsm.jpg)         | ![Richting 2 op gsm](verslag-beelden/richting2-gsm.jpg)         | ![Richting 3 op gsm](verslag-beelden/richting3-gsm.jpg)         |
 
 ### Waarom richting 1
 
-Ik koos richting 1 omdat die het beste aansluit bij wat de bezoeker moet kunnen: in enkele minuten zien wat ik kan.
+Ik koos richting 1 omdat deze mijn vaardigheden op een toegankelijke en interactieve manier laat zien.
 
-In richting 1 speel je een kleine versie van MindRush met vijf vragen over mij. MindRush is mijn sterkste project. De bezoeker ziet daardoor niet alleen een beeld van mijn werk, maar probeert het ook zelf. In richting 2 en 3 bekijkt de bezoeker mijn werk zonder zelf iets te doen.
+In richting 1 speel je een kleine versie van MindRush met vijf vragen over mij. MindRush is mijn sterkste project. De bezoeker ziet daardoor niet alleen een beeld van mijn werk, maar probeert het ook zelf. De andere richtingen leggen in de hero meer nadruk op projectbeelden.
 
 In richting 1 heeft elk project ook een eigen kleur. Daardoor zijn de zeven projecten van elkaar te onderscheiden, ook bij het snel scrollen. In richting 2 en 3 hebben alle projecten dezelfde kleur.
 
@@ -50,7 +50,7 @@ Het risico van richting 1 is dat ze te druk wordt voor een werkgever. Daarom is 
 
 ## 3. Welke keuzes maakte ik zelf?
 
-Ik liet de code schrijven door Claude Code, een AI-tool. Na elke versie beoordeelde ik de site en gaf ik aan wat weg moest of moest veranderen. Als ik iets twee keer moest aangeven, nam ik het op als regel in `AGENTS.md` om herhaling te voorkomen.
+Ik gebruikte de AI-tool Claude Code om de code te schrijven. Na elke versie beoordeelde ik het resultaat en gaf ik aan welke onderdelen moesten verdwijnen of veranderen. Terugkerende aandachtspunten legde ik vast in `AGENTS.md`, zodat ze bij volgende aanpassingen werden meegenomen.
 
 ### Geen foto in de hero
 
@@ -132,7 +132,7 @@ Zo is het nu:
 
 Toen ik meer uitleg per project vroeg, schreef de AI zaken die ik nooit had vermeld: redenen, moeilijkheden en lessen die niet overeenkwamen met wat er was gebeurd. Ook beschreef de AI wat het programma doet alsof ik dat zelf doe, zoals in "Elke frame controleer ik of de speler iets raakt".
 
-Ik schrapte alles wat niet klopte. Nu staat er alleen wat ik zelf aangaf of wat op de beelden te zien is. "Ik" gebruik ik alleen voor wat ik zelf bouwde. Een werkgever moet me in een gesprek naar elke zin kunnen vragen, zodat ik die kan toelichten.
+Ik verwijderde de onjuiste passages en behield informatie die ik zelf aanleverde of die uit het beeldmateriaal blijkt. Ik gebruik de ik-vorm voor mijn eigen bijdrage. Zo kan ik de inhoud tijdens een gesprek toelichten.
 
 Wat de AI schreef:
 
@@ -146,7 +146,7 @@ Wat er nu staat:
 
 Eerst stond er een grote titel, "Laat iets weten.", een knop "Mail me" en knoppen voor GitHub en een cv die nergens naartoe leidden. Een knop zonder bestemming is minder bruikbaar dan geen knop.
 
-Nu staan mijn e-mailadres en LinkedIn-adres volledig vermeld, met een knop om meteen te mailen. Wie het adres wil overtypen, kan het direct zien. Ik maakte de titel in enkele stappen kleiner.
+Nu zijn mijn e-mailadres en LinkedIn-adres volledig zichtbaar en kan de bezoeker via een knop rechtstreeks mailen. Het adres kan ook worden overgetypt. Daarnaast verkleinde ik de titel stapsgewijs.
 
 Zo zag het eruit:
 
@@ -156,7 +156,7 @@ Zo is het nu:
 
 ![Het contactblok van nu](verslag-beelden/contact-na.jpg)
 
-### Kleinere dingen
+### Overige ontwerpkeuzes
 
 De AI maakte van de titel een slogan: "Ik bouw spellen, platformen en een deur die luistert." Nu staat mijn naam als titel, zodat direct duidelijk is van wie de site is.
 
@@ -192,18 +192,8 @@ Opgelost:
 
 ![De lijsten bovenaan](verslag-beelden/fout-kolommen-na.jpg)
 
-### Te kleine links bij contact
-
-Het e-mailadres en de LinkedIn-link waren slechts 21 px hoog. Daardoor kon je er op een gsm gemakkelijk naast tikken. Nu zijn ze minstens 44 px hoog.
-
-### Nog een paar dingen
-
-Op 320 px liep de tekst van MindRush buiten het blok en paste de uitleg in het spel niet. De kolommen mogen nu smaller worden dan hun inhoud. Op een zeer smalle gsm is de tekst in het spel kleiner.
-
-De foto bij Over mij kon niet hoger staan omdat ze hoger was dan de tekst ernaast. Een negatieve bovenmarge loste dat op.
-
 ## AI-tools die ik gebruikte
 
 Ik gebruikte Claude Code met het model Claude Opus 5.5 om de HTML, CSS en JavaScript te laten schrijven.
 
-Binnen Claude Code gebruikte ik twee skills. Met ui-ux-pro-max zocht ik de stijl, kleuren en lettertypes voor de drie richtingen. Met ai-slop-filter controleerde ik de teksten van de site en dit verslag om zinnen te schrappen die als AI klonken.
+Binnen Claude Code gebruikte ik alleen de skill ui-ux-pro-max om stijlen, kleuren en lettertypes voor de drie richtingen te verkennen.
